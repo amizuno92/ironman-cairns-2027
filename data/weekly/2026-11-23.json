@@ -4,78 +4,116 @@
   "phase": "Base 2",
   "kind": "load",
   "focus": "Walk-run stage 4, then continuous running next week.",
-  "planned_hours": 10.27,
-  "actual_hours": 0,
+  "planned_hours": 9.85,
+  "actual_hours": 9.6,
   "planned_by_sport_h": {
     "Swim": 2.76,
     "Run": 1.5,
-    "Bike": 4.59,
+    "Bike": 4.17,
     "Strength": 1.42
   },
-  "actual_by_sport_h": {},
-  "compliance_pct": 0.0,
-  "sessions_planned": 12,
-  "sessions_done": 0,
-  "missed": [
-    {
-      "id": "w07-mon-swim-1",
-      "date": "2026-11-23",
-      "sport": "Swim",
-      "title": "Aerobic endurance",
-      "duration_min": 55
-    },
-    {
-      "id": "w07-mon-run-1",
-      "date": "2026-11-23",
-      "sport": "Run",
-      "title": "Walk-run (stage 4)",
-      "duration_min": 30
-    }
-  ],
+  "actual_by_sport_h": {
+    "Run": 1.29,
+    "Swim": 2.39,
+    "Bike": 3.73,
+    "Strength": 2.19
+  },
+  "compliance_pct": 97.0,
+  "sessions_planned": 11,
+  "sessions_done": 11,
+  "missed": [],
   "intensity": {
-    "endurance_hours": 0.0,
-    "z4plus_min": 0,
-    "z4plus_pct": null,
-    "bike_power_zone_min": {},
+    "endurance_hours": 7.43,
+    "z4plus_min": 71,
+    "z4plus_pct": 16.0,
+    "bike_power_zone_min": {
+      "Z1": 65,
+      "Z2": 73,
+      "Z3": 38,
+      "Z4": 18,
+      "Z5": 17,
+      "Z6": 9,
+      "Z7": 4
+    },
     "hr_zone_min": [
-      0,
-      0,
-      0,
-      0,
-      0,
+      335,
+      171,
+      43,
+      22,
+      4,
       0,
       0
     ]
   },
-  "load": 0,
-  "run_km": 0.0,
+  "load": 498,
+  "run_km": 14.31,
   "prev_week_run_km": 13.4,
-  "run_km_change_pct": -100.0,
-  "swims": 0,
+  "run_km_change_pct": 6.8,
+  "swims": 3,
   "fitness": {
-    "resting_hr_baseline": 53.0,
+    "resting_hr_baseline": 52.5,
     "resting_hr_recent": [
       null,
-      null
+      53
     ],
-    "hrv_baseline": 25.0,
+    "hrv_baseline": 29.5,
     "hrv_recent": [
       null,
-      null
+      29.0
     ],
-    "ctl": 46.5,
-    "atl": 40.4,
-    "tsb": 6.1
+    "ctl": 53.5,
+    "atl": 74.1,
+    "tsb": -20.5
   },
-  "lift_sessions": [],
+  "lift_sessions": [
+    "2026-11-24-A.json",
+    "2026-11-26-B.json"
+  ],
   "tests": [],
-  "flags": [],
+  "flags": [
+    {
+      "level": "info",
+      "code": "short",
+      "msg": "31' vs 70' planned",
+      "date": "2026-11-24"
+    },
+    {
+      "level": "warn",
+      "code": "reps_missed",
+      "msg": "3/6 reps completed",
+      "date": "2026-11-24"
+    },
+    {
+      "level": "warn",
+      "code": "too_long",
+      "msg": "1h04 vs 45' planned (43% over)",
+      "date": "2026-11-24"
+    },
+    {
+      "level": "info",
+      "code": "z4plus",
+      "msg": "7' at Z4+ in an easy ride",
+      "date": "2026-11-26"
+    },
+    {
+      "level": "warn",
+      "code": "too_long",
+      "msg": "1h07 vs 40' planned (69% over)",
+      "date": "2026-11-26"
+    },
+    {
+      "level": "warn",
+      "code": "too_hard",
+      "msg": "NP 200W above the 186W ceiling for this ride",
+      "date": "2026-11-28"
+    }
+  ],
   "next_week": {
     "week": 8,
     "start": "2026-11-30",
     "phase": "Base 2",
     "kind": "load",
     "focus": "First continuous runs (25–30'). Long ride 2h45.",
-    "planned_hours": 11.17
+    "planned_hours": 10.58
   }
 }

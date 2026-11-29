@@ -1,0 +1,7 @@
+# CSS / threshold · Wed 2026-12-02 · Midday
+
+**Target:** Z4 CSS 1:28–1:32/100m · RPE 7; 50s Z5 ≤1:26/100m · RPE 8–9
+
+**Set:** WU 400 + 4×50 build /15s. MS 17×100 @ CSS 1:28–1:32 /12s + 6×50 @ ≤1:24 /20s. CD 200 easy (+200 pull if time).
+
+Duration ~60' · ~2.8 km
