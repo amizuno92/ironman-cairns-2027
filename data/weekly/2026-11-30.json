@@ -1,0 +1,66 @@
+{
+  "week_start": "2026-11-30",
+  "plan_week": 8,
+  "phase": "Base 2",
+  "kind": "load",
+  "focus": "First continuous runs (25–30'). Long ride 2h45.",
+  "planned_hours": 10.59,
+  "actual_hours": 0,
+  "planned_by_sport_h": {
+    "Bike": 4.75,
+    "Strength": 1.42,
+    "Swim": 3.0,
+    "Run": 1.42
+  },
+  "actual_by_sport_h": {},
+  "compliance_pct": 0.0,
+  "sessions_planned": 11,
+  "sessions_done": 0,
+  "missed": [],
+  "intensity": {
+    "endurance_hours": 0.0,
+    "z4plus_min": 0,
+    "z4plus_pct": null,
+    "bike_power_zone_min": {},
+    "hr_zone_min": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "load": 0,
+  "run_km": 0.0,
+  "prev_week_run_km": 14.31,
+  "run_km_change_pct": -100.0,
+  "swims": 0,
+  "fitness": {
+    "resting_hr_baseline": 53,
+    "resting_hr_recent": [
+      null,
+      null
+    ],
+    "hrv_baseline": 27.0,
+    "hrv_recent": [
+      null,
+      null
+    ],
+    "ctl": 52.3,
+    "atl": 64.2,
+    "tsb": -11.9
+  },
+  "lift_sessions": [],
+  "tests": [],
+  "flags": [],
+  "next_week": {
+    "week": 9,
+    "start": "2026-12-07",
+    "phase": "Base 2",
+    "kind": "load",
+    "focus": "Continuous running established (4 runs incl. first brick). Run volume now capped at +10%/wk.",
+    "planned_hours": 11.33
+  }
+}
