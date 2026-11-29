@@ -28,19 +28,19 @@
     "swims": 3
   },
   "wellness": {
-    "resting_hr_baseline": 53,
+    "resting_hr_baseline": 52.5,
     "resting_hr_recent": [
       null,
-      null
+      53
     ],
-    "hrv_baseline": 27.0,
+    "hrv_baseline": 29.5,
     "hrv_recent": [
       null,
-      null
+      29.0
     ],
-    "ctl": 52.5,
-    "atl": 68.5,
-    "tsb": -15.9
+    "ctl": 53.5,
+    "atl": 74.1,
+    "tsb": -20.5
   },
   "flags": []
 }
