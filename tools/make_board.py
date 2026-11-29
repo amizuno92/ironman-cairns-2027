@@ -77,7 +77,7 @@ def main():
     sub(r"IRONMAN Cairns · Week 3 of 35 · Base 1</div><h1>.*?</h1>", f"IRONMAN Cairns · Week {n} of 35 · {week['phase']}</div><h1>{rng}</h1>")
     runs = sum(1 for x in S if x.get("run"))
     sub(r"3 walk-runs · alternate days", f"{runs} walk-runs · alternate days" if runs else "Running per plan")
-    focus = week["focus"].replace("<", "&lt;")
+    focus = week["focus"].replace("<", "&lt;").replace("'", "&#39;").replace("\\", "&#92;")  # it lands in a JS '...' string
     sub(r'<p class="foot">.*?</p>', f'<p class="foot">Week {n} focus: {focus} Planned {week["planned_hours"]}h. Times assume swims at midday, runs and rides in the morning, gym in the evening. Warnings show when a move breaks a rule.</p>')
     tpl = tpl.replace("w3-pending", f"w{n}-pending").replace("w3-layout", f"w{n}-layout")
     out = ROOT / "boards" / f"week{n}.html"
