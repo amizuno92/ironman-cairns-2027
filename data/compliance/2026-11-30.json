@@ -1,0 +1,119 @@
+{
+  "date": "2026-11-30",
+  "weekday": "Mon",
+  "plan_week": 8,
+  "phase": "Base 2",
+  "week_kind": "load",
+  "sessions": [],
+  "missed_so_far_this_week": [],
+  "still_to_do_this_week": [
+    {
+      "id": "w08-tue-bike-1",
+      "date": "2026-12-01",
+      "sport": "Bike",
+      "title": "Intervals — Z5 VO2max",
+      "duration_min": 70
+    },
+    {
+      "id": "w08-tue-strength-1",
+      "date": "2026-12-01",
+      "sport": "Strength",
+      "title": "Strength A — base",
+      "duration_min": 45
+    },
+    {
+      "id": "w08-wed-swim-1",
+      "date": "2026-12-02",
+      "sport": "Swim",
+      "title": "CSS / threshold",
+      "duration_min": 60
+    },
+    {
+      "id": "w08-wed-run-1",
+      "date": "2026-12-02",
+      "sport": "Run",
+      "title": "Easy run",
+      "duration_min": 25
+    },
+    {
+      "id": "w08-thu-bike-1",
+      "date": "2026-12-03",
+      "sport": "Bike",
+      "title": "Endurance ride",
+      "duration_min": 50
+    },
+    {
+      "id": "w08-thu-strength-1",
+      "date": "2026-12-03",
+      "sport": "Strength",
+      "title": "Strength B — base",
+      "duration_min": 40
+    },
+    {
+      "id": "w08-fri-swim-1",
+      "date": "2026-12-04",
+      "sport": "Swim",
+      "title": "Long aerobic swim",
+      "duration_min": 60
+    },
+    {
+      "id": "w08-fri-run-1",
+      "date": "2026-12-04",
+      "sport": "Run",
+      "title": "Easy run",
+      "duration_min": 30
+    },
+    {
+      "id": "w08-sat-bike-1",
+      "date": "2026-12-05",
+      "sport": "Bike",
+      "title": "Long ride",
+      "duration_min": 165
+    },
+    {
+      "id": "w08-sun-swim-1",
+      "date": "2026-12-06",
+      "sport": "Swim",
+      "title": "Aerobic endurance",
+      "duration_min": 60
+    },
+    {
+      "id": "w08-sun-run-1",
+      "date": "2026-12-06",
+      "sport": "Run",
+      "title": "Easy run",
+      "duration_min": 30
+    }
+  ],
+  "week_to_date": {
+    "actual_hours": 0.0,
+    "planned_hours_to_date": 0.0,
+    "planned_hours_week": 10.58,
+    "by_sport_actual_h": {},
+    "by_sport_planned_h": {
+      "Bike": 4.75,
+      "Strength": 1.42,
+      "Swim": 3.0,
+      "Run": 1.42
+    },
+    "run_km": 0.0,
+    "prev_week_run_km": 14.31,
+    "swims": 0
+  },
+  "wellness": {
+    "resting_hr_baseline": 53,
+    "resting_hr_recent": [
+      null,
+      null
+    ],
+    "hrv_baseline": 27.0,
+    "hrv_recent": [
+      null,
+      null
+    ],
+    "ctl": 52.3,
+    "atl": 64.2,
+    "tsb": -11.9
+  },
+  "flags": []
+}
