@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-01",
+  "weekday": "Tue",
+  "plan_week": 8,
+  "phase": "Base 2",
+  "week_kind": "load",
+  "sessions": [
+    {
+      "activity_id": "i216618116",
+      "name": "Zwift - W8 Tue - Intervals — Z5 VO2max",
+      "actual_date": "2026-12-01",
+      "planned_date": "2026-12-01",
+      "moved": false,
+      "kind": "bike_intervals",
+      "planned_min": 70,
+      "actual_min": 17.8,
+      "duration_ratio": 0.25,
+      "avg_hr": 119,
+      "max_hr": 146,
+      "load": 15,
+      "rpe": null,
+      "feel": null,
+      "notes": null,
+      "avg_w": 162,
+      "np_w": 182,
+      "if": 0.7,
+      "decoupling_pct": -18.1,
+      "zone_secs": {
+        "Z1": 361,
+        "Z2": 580,
+        "Z3": 2,
+        "Z4": 5,
+        "Z5": 118,
+        "Z6": 0,
+        "Z7": 0,
+        "SS": 1
+      },
+      "reps": {
+        "planned_reps": 5,
+        "planned_rep_min": 5,
+        "done_reps": 1,
+        "band_w": [
+          267,
+          280
+        ],
+        "reps": [
+          {
+            "secs": 121,
+            "watts": 274,
+            "hr": 137
+          }
+        ],
+        "avg_rep_w": 274
+      },
+      "flags": [
+        {
+          "level": "info",
+          "code": "short",
+          "msg": "18' vs 70' planned"
+        },
+        {
+          "level": "warn",
+          "code": "reps_missed",
+          "msg": "1/5 reps completed"
+        }
+      ],
+      "planned_id": "w08-tue-bike-1",
+      "planned_title": "Intervals — Z5 VO2max",
+      "sport": "Bike"
+    }
+  ],
+  "missed_so_far_this_week": [
+    {
+      "id": "w08-tue-strength-1",
+      "date": "2026-12-01",
+      "sport": "Strength",
+      "title": "Strength A — base",
+      "duration_min": 45
+    }
+  ],
+  "still_to_do_this_week": [
+    {
+      "id": "w08-wed-swim-1",
+      "date": "2026-12-02",
+      "sport": "Swim",
+      "title": "CSS / threshold",
+      "duration_min": 60
+    },
+    {
+      "id": "w08-thu-bike-1",
+      "date": "2026-12-03",
+      "sport": "Bike",
+      "title": "Endurance ride",
+      "duration_min": 50
+    },
+    {
+      "id": "w08-thu-strength-1",
+      "date": "2026-12-03",
+      "sport": "Strength",
+      "title": "Strength B — base",
+      "duration_min": 40
+    },
+    {
+      "id": "w08-fri-swim-1",
+      "date": "2026-12-04",
+      "sport": "Swim",
+      "title": "Long aerobic swim",
+      "duration_min": 60
+    },
+    {
+      "id": "w08-fri-run-1",
+      "date": "2026-12-04",
+      "sport": "Run",
+      "title": "Easy run",
+      "duration_min": 30
+    },
+    {
+      "id": "w08-sat-bike-1",
+      "date": "2026-12-05",
+      "sport": "Bike",
+      "title": "Long ride",
+      "duration_min": 165
+    },
+    {
+      "id": "w08-sun-swim-1",
+      "date": "2026-12-06",
+      "sport": "Swim",
+      "title": "Aerobic endurance",
+      "duration_min": 60
+    },
+    {
+      "id": "w08-sun-run-1",
+      "date": "2026-12-06",
+      "sport": "Run",
+      "title": "Easy run",
+      "duration_min": 30
+    }
+  ],
+  "week_to_date": {
+    "actual_hours": 0.71,
+    "planned_hours_to_date": 1.92,
+    "planned_hours_week": 10.58,
+    "by_sport_actual_h": {
+      "Run": 0.42,
+      "Bike": 0.3
+    },
+    "by_sport_planned_h": {
+      "Bike": 4.75,
+      "Strength": 1.42,
+      "Swim": 3.0,
+      "Run": 1.42
+    },
+    "run_km": 5.04,
+    "prev_week_run_km": 14.31,
+    "swims": 0
+  },
+  "wellness": {
+    "resting_hr_baseline": 53,
+    "resting_hr_recent": [
+      null,
+      null
+    ],
+    "hrv_baseline": 27.0,
+    "hrv_recent": [
+      null,
+      null
+    ],
+    "ctl": 53.2,
+    "atl": 66.5,
+    "tsb": -13.4
+  },
+  "flags": [
+    {
+      "level": "info",
+      "code": "short",
+      "msg": "18' vs 70' planned"
+    },
+    {
+      "level": "warn",
+      "code": "reps_missed",
+      "msg": "1/5 reps completed"
+    }
+  ]
+}
