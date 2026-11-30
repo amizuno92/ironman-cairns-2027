@@ -91,12 +91,153 @@
     "total_elevation_gain": 16.0,
     "carbs_used": 64,
     "calories": 164,
-    "icu_ctl": 53.165462,
-    "icu_atl": 66.54149,
+    "icu_ctl": 53.236046,
+    "icu_atl": 70.268906,
     "icu_weight": 80.0,
     "icu_lap_count": 9,
     "polarization_index": 3.17,
     "lthr": 161,
     "athlete_max_hr": 175
+  },
+  {
+    "id": "i216627508",
+    "name": "Zwift - Pacer Group Ride with Maria",
+    "type": "VirtualRide",
+    "start_date_local": "2026-12-01T05:28:14",
+    "start_date": "2026-11-30T19:28:14Z",
+    "moving_time": 243,
+    "elapsed_time": 243,
+    "distance": 2184.52,
+    "icu_average_watts": 167,
+    "icu_weighted_avg_watts": 171,
+    "icu_intensity": 66.02316,
+    "icu_ftp": 259,
+    "icu_training_load": 3,
+    "average_heartrate": 115,
+    "max_heartrate": 130,
+    "average_cadence": 88.40171,
+    "average_speed": 8.952,
+    "pace": 8.989795,
+    "decoupling": 9.612572,
+    "icu_efficiency_factor": 1.4869565,
+    "icu_variability_index": 1.0239521,
+    "icu_zone_times": [
+      {
+        "id": "Z1",
+        "secs": 32
+      },
+      {
+        "id": "Z2",
+        "secs": 212
+      },
+      {
+        "id": "Z3",
+        "secs": 0
+      },
+      {
+        "id": "Z4",
+        "secs": 0
+      },
+      {
+        "id": "Z5",
+        "secs": 0
+      },
+      {
+        "id": "Z6",
+        "secs": 0
+      },
+      {
+        "id": "Z7",
+        "secs": 0
+      },
+      {
+        "id": "SS",
+        "secs": 0
+      }
+    ],
+    "icu_hr_zone_times": [
+      236,
+      8,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "icu_hr_zones": [
+      129,
+      144,
+      149,
+      160,
+      165,
+      170,
+      175
+    ],
+    "icu_power_zones": [
+      55,
+      75,
+      90,
+      105,
+      120,
+      150,
+      999
+    ],
+    "device_name": "ZWIFT \\>f",
+    "trainer": true,
+    "source": "ZWIFT",
+    "total_elevation_gain": 10.0,
+    "carbs_used": 17,
+    "calories": 39,
+    "icu_ctl": 53.236046,
+    "icu_atl": 70.268906,
+    "icu_weight": 80.0,
+    "icu_lap_count": 1,
+    "polarization_index": 0.0,
+    "lthr": 161,
+    "athlete_max_hr": 175
+  },
+  {
+    "id": "i216689798",
+    "name": "Strength Training",
+    "type": "WeightTraining",
+    "start_date_local": "2026-12-01T06:09:27",
+    "start_date": "2026-11-30T20:09:27Z",
+    "moving_time": 4014,
+    "elapsed_time": 4014,
+    "icu_intensity": 47.357273,
+    "icu_training_load": 25,
+    "average_heartrate": 109,
+    "max_heartrate": 158,
+    "icu_hr_zone_times": [
+      3969,
+      33,
+      12,
+      1,
+      0,
+      0,
+      0
+    ],
+    "icu_hr_zones": [
+      140,
+      149,
+      157,
+      166,
+      171,
+      176,
+      184
+    ],
+    "interval_summary": [
+      "1x 1h6m 108bpm"
+    ],
+    "device_name": "Watch6,18",
+    "source": "OAUTH_CLIENT",
+    "calories": 435,
+    "icu_ctl": 53.236046,
+    "icu_atl": 70.268906,
+    "icu_weight": 80.0,
+    "icu_lap_count": 1,
+    "polarization_index": 0.0,
+    "lthr": 167,
+    "athlete_max_hr": 184
   }
 ]

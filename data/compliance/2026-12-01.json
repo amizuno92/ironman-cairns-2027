@@ -67,17 +67,77 @@
       "planned_id": "w08-tue-bike-1",
       "planned_title": "Intervals — Z5 VO2max",
       "sport": "Bike"
-    }
-  ],
-  "missed_so_far_this_week": [
+    },
     {
-      "id": "w08-tue-strength-1",
-      "date": "2026-12-01",
-      "sport": "Strength",
-      "title": "Strength A — base",
-      "duration_min": 45
+      "activity_id": "i216627508",
+      "name": "Zwift - Pacer Group Ride with Maria",
+      "actual_date": "2026-12-01",
+      "planned_date": "2026-12-03",
+      "moved": true,
+      "kind": "bike_endurance",
+      "planned_min": 50,
+      "actual_min": 4.0,
+      "duration_ratio": 0.08,
+      "avg_hr": 115,
+      "max_hr": 130,
+      "load": 3,
+      "rpe": null,
+      "feel": null,
+      "notes": null,
+      "avg_w": 167,
+      "np_w": 171,
+      "if": 0.66,
+      "decoupling_pct": 9.6,
+      "zone_secs": {
+        "Z1": 32,
+        "Z2": 212,
+        "Z3": 0,
+        "Z4": 0,
+        "Z5": 0,
+        "Z6": 0,
+        "Z7": 0,
+        "SS": 0
+      },
+      "flags": [
+        {
+          "level": "info",
+          "code": "short",
+          "msg": "4' vs 50' planned"
+        }
+      ],
+      "planned_id": "w08-thu-bike-1",
+      "planned_title": "Endurance ride",
+      "sport": "Bike"
+    },
+    {
+      "activity_id": "i216689798",
+      "name": "Strength Training",
+      "actual_date": "2026-12-01",
+      "planned_date": "2026-12-01",
+      "moved": false,
+      "kind": "strength",
+      "planned_min": 45,
+      "actual_min": 66.9,
+      "duration_ratio": 1.49,
+      "avg_hr": 109,
+      "max_hr": 158,
+      "load": 25,
+      "rpe": null,
+      "feel": null,
+      "notes": null,
+      "flags": [
+        {
+          "level": "warn",
+          "code": "too_long",
+          "msg": "1h07 vs 45' planned (49% over)"
+        }
+      ],
+      "planned_id": "w08-tue-strength-1",
+      "planned_title": "Strength A — base",
+      "sport": "Strength"
     }
   ],
+  "missed_so_far_this_week": [],
   "still_to_do_this_week": [
     {
       "id": "w08-wed-swim-1",
@@ -85,13 +145,6 @@
       "sport": "Swim",
       "title": "CSS / threshold",
       "duration_min": 60
-    },
-    {
-      "id": "w08-thu-bike-1",
-      "date": "2026-12-03",
-      "sport": "Bike",
-      "title": "Endurance ride",
-      "duration_min": 50
     },
     {
       "id": "w08-thu-strength-1",
@@ -137,12 +190,13 @@
     }
   ],
   "week_to_date": {
-    "actual_hours": 0.71,
+    "actual_hours": 1.9,
     "planned_hours_to_date": 1.92,
     "planned_hours_week": 10.58,
     "by_sport_actual_h": {
       "Run": 0.42,
-      "Bike": 0.3
+      "Bike": 0.36,
+      "Strength": 1.11
     },
     "by_sport_planned_h": {
       "Bike": 4.75,
@@ -155,19 +209,19 @@
     "swims": 0
   },
   "wellness": {
-    "resting_hr_baseline": 53,
+    "resting_hr_baseline": 53.0,
     "resting_hr_recent": [
       null,
-      null
+      53
     ],
-    "hrv_baseline": 27.0,
+    "hrv_baseline": 28.0,
     "hrv_recent": [
       null,
-      null
+      38.0
     ],
     "ctl": 53.2,
-    "atl": 66.5,
-    "tsb": -13.4
+    "atl": 70.3,
+    "tsb": -17.0
   },
   "flags": [
     {
@@ -179,6 +233,16 @@
       "level": "warn",
       "code": "reps_missed",
       "msg": "1/5 reps completed"
+    },
+    {
+      "level": "info",
+      "code": "short",
+      "msg": "4' vs 50' planned"
+    },
+    {
+      "level": "warn",
+      "code": "too_long",
+      "msg": "1h07 vs 45' planned (49% over)"
     }
   ]
 }
