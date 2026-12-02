@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-02",
+  "weekday": "Wed",
+  "plan_week": 8,
+  "phase": "Base 2",
+  "week_kind": "load",
+  "sessions": [
+    {
+      "activity_id": "i217125448",
+      "name": "Run",
+      "actual_date": "2026-12-02",
+      "planned_date": "2026-12-02",
+      "moved": false,
+      "kind": "run_easy",
+      "planned_min": 25,
+      "actual_min": 34.4,
+      "duration_ratio": 1.38,
+      "avg_hr": 112,
+      "max_hr": 160,
+      "load": 14,
+      "rpe": 4,
+      "feel": null,
+      "notes": null,
+      "distance_km": 5.02,
+      "pace_s_per_km": 412.0,
+      "flags": [
+        {
+          "level": "warn",
+          "code": "too_long",
+          "msg": "34' vs 25' planned (38% over)"
+        }
+      ],
+      "planned_id": "w08-wed-run-1",
+      "planned_title": "Easy run",
+      "sport": "Run"
+    },
+    {
+      "activity_id": "i217189131",
+      "name": "Swim",
+      "actual_date": "2026-12-02",
+      "planned_date": "2026-12-02",
+      "moved": false,
+      "kind": "swim_css",
+      "planned_min": 60,
+      "actual_min": 52.4,
+      "duration_ratio": 0.87,
+      "avg_hr": 152,
+      "max_hr": 162,
+      "load": 55,
+      "rpe": null,
+      "feel": null,
+      "notes": null,
+      "distance_m": 3000.0,
+      "pace_s_per_100m": 104.8,
+      "pace": "1:45",
+      "flags": [],
+      "planned_id": "w08-wed-swim-1",
+      "planned_title": "CSS / threshold",
+      "sport": "Swim"
+    }
+  ],
+  "missed_so_far_this_week": [],
+  "still_to_do_this_week": [
+    {
+      "id": "w08-thu-strength-1",
+      "date": "2026-12-03",
+      "sport": "Strength",
+      "title": "Strength B — base",
+      "duration_min": 40
+    },
+    {
+      "id": "w08-fri-swim-1",
+      "date": "2026-12-04",
+      "sport": "Swim",
+      "title": "Long aerobic swim",
+      "duration_min": 60
+    },
+    {
+      "id": "w08-sat-bike-1",
+      "date": "2026-12-05",
+      "sport": "Bike",
+      "title": "Long ride",
+      "duration_min": 165
+    },
+    {
+      "id": "w08-sun-swim-1",
+      "date": "2026-12-06",
+      "sport": "Swim",
+      "title": "Aerobic endurance",
+      "duration_min": 60
+    },
+    {
+      "id": "w08-sun-run-1",
+      "date": "2026-12-06",
+      "sport": "Run",
+      "title": "Easy run",
+      "duration_min": 30
+    }
+  ],
+  "week_to_date": {
+    "actual_hours": 3.34,
+    "planned_hours_to_date": 3.33,
+    "planned_hours_week": 10.58,
+    "by_sport_actual_h": {
+      "Run": 0.99,
+      "Bike": 0.36,
+      "Strength": 1.11,
+      "Swim": 0.87
+    },
+    "by_sport_planned_h": {
+      "Bike": 4.75,
+      "Strength": 1.42,
+      "Swim": 3.0,
+      "Run": 1.42
+    },
+    "run_km": 10.06,
+    "prev_week_run_km": 14.31,
+    "swims": 1
+  },
+  "wellness": {
+    "resting_hr_baseline": 53.0,
+    "resting_hr_recent": [
+      null,
+      49
+    ],
+    "hrv_baseline": 30.5,
+    "hrv_recent": [
+      null,
+      29.0
+    ],
+    "ctl": 53.6,
+    "atl": 70.1,
+    "tsb": -16.5
+  },
+  "flags": [
+    {
+      "level": "warn",
+      "code": "too_long",
+      "msg": "34' vs 25' planned (38% over)"
+    }
+  ]
+}
