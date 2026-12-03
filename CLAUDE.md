@@ -20,6 +20,7 @@ You are reviewing Andrew Mizuno's training for IRONMAN Cairns (13 June 2027) as 
 - `data/weekly/<monday>.json`: weekly summary (Sunday).
 - `data/lifts/`: strength sessions. `data/tests/`: FTP/CSS results.
 - `workouts/zwo/`, `workouts/swim/`: generated sessions.
+- Planner (pinned, rolling 4 weeks, Andrew drags and ticks sessions there): https://claude.ai/artifact/RyQWhJnoUUpDeZQ8EbRZs6 (slug `ca3b77fe-e86c-4a79-b71d-29c4a61d9019`), built by `tools/make_planner.py`. It replaces the weekly boards.
 - Plan page (read-only, pinned): https://claude.ai/artifact/UEh6H4w31yJsSz3WMLjYAk, built by `tools/make_plan_page.py` into `boards/plan.html`.
 - Lift Log artifact (strength sessions Andrew logs himself): https://claude.ai/artifact/Hif8tiRF3hJv6LHMPsM1jq. If the `ArtifactData` tool is available, read collection `sessions` and mirror any new documents into `data/lifts/<date>-<label>.json`.
 
@@ -50,6 +51,7 @@ Tone: concise, specific, numbers first, like a coach's text message. Praise only
 2. Write `reports/weekly/<monday>.md`: planned vs actual by sport, Z4+ share (target ≈10–20% of endurance time), load and CTL/ATL/TSB, run km vs cap, walk-run stage reached, strength done and lift trends, FTP checkpoint status (from `rules.json` → `ftp_checkpoints` and `data/tests/`), and the 3 key sessions of next week.
 3. If next week needs changing (missed key work, fatigue flags, pain, travel Andrew mentioned, a new test result), open a **pull request** on branch `review/<monday>` that edits `plan/plan.py`, re-runs `python scripts/export_plan.py`, `python scripts/check_plan.py` and `python plan/build.py` (from `plan/`), and lists each change with its reason. Otherwise state "no plan changes".
    Whenever `plan/plan.json` on `main` has changed since the last rebuild, run `python tools/make_plan_page.py`, wrap it with `python tools/wrap_page.py boards/plan.html .publish/plan/index.html`, and republish that file as `index.html` to the pinned plan page https://claude.ai/artifact/UEh6H4w31yJsSz3WMLjYAk (slug `dc901ea9-a40a-4fa3-bec2-448fe256ca11`; read its live version first), then commit `boards/plan.html`.
+   In the same case, rebuild the Planner without losing Andrew's moves: read the live page, save the JSON inside `<script type="application/json" id="state">` to `.publish/planner_state.json`, run `python tools/make_planner.py .publish/planner_state.json` and `python tools/wrap_page.py boards/planner.html .publish/planner/index.html .publish/planner_state.json`, republish that as `index.html` to the Planner (read its live version first), and commit `boards/planner.html`.
 4. Final message (push notification): week verdict in 2–3 lines and whether a PR is waiting.
 
 ## Test weeks (6, 10, 14, 18, 22, …)
