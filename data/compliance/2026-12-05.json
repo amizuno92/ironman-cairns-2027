@@ -4,16 +4,55 @@
   "plan_week": 8,
   "phase": "Base 2",
   "week_kind": "load",
-  "sessions": [],
-  "missed_so_far_this_week": [
+  "sessions": [
     {
-      "id": "w08-sat-bike-1",
-      "date": "2026-12-05",
-      "sport": "Bike",
-      "title": "Long ride",
-      "duration_min": 165
+      "activity_id": "i218393421",
+      "name": "Gold Coast Road Cycling",
+      "actual_date": "2026-12-05",
+      "planned_date": "2026-12-05",
+      "moved": false,
+      "kind": "bike_long",
+      "planned_min": 165,
+      "actual_min": 166.8,
+      "duration_ratio": 1.01,
+      "avg_hr": 131,
+      "max_hr": 153,
+      "load": 177,
+      "rpe": null,
+      "feel": null,
+      "notes": null,
+      "avg_w": 172,
+      "np_w": 193,
+      "if": 0.8,
+      "decoupling_pct": 5.8,
+      "zone_secs": {
+        "Z1": 2452,
+        "Z2": 2944,
+        "Z3": 2293,
+        "Z4": 1092,
+        "Z5": 464,
+        "Z6": 485,
+        "Z7": 277,
+        "SS": 1435
+      },
+      "flags": [
+        {
+          "level": "warn",
+          "code": "too_hard",
+          "msg": "NP 193W above the 186W ceiling for this ride"
+        },
+        {
+          "level": "info",
+          "code": "decoupling",
+          "msg": "HR/power decoupling 5.8% (aerobic durability limit)"
+        }
+      ],
+      "planned_id": "w08-sat-bike-1",
+      "planned_title": "Long ride",
+      "sport": "Bike"
     }
   ],
+  "missed_so_far_this_week": [],
   "still_to_do_this_week": [
     {
       "id": "w08-sun-swim-1",
@@ -31,12 +70,12 @@
     }
   ],
   "week_to_date": {
-    "actual_hours": 6.33,
+    "actual_hours": 9.11,
     "planned_hours_to_date": 9.08,
     "planned_hours_week": 10.58,
     "by_sport_actual_h": {
       "Run": 1.49,
-      "Bike": 1.23,
+      "Bike": 4.01,
       "Strength": 1.88,
       "Swim": 1.73
     },
@@ -51,19 +90,30 @@
     "swims": 2
   },
   "wellness": {
-    "resting_hr_baseline": 53.0,
+    "resting_hr_baseline": 53,
     "resting_hr_recent": [
       null,
-      null
+      54
     ],
-    "hrv_baseline": 33.5,
+    "hrv_baseline": 32.0,
     "hrv_recent": [
       null,
-      null
+      29.0
     ],
-    "ctl": 52.9,
-    "atl": 61.8,
-    "tsb": -8.9
+    "ctl": 57.1,
+    "atl": 85.4,
+    "tsb": -28.3
   },
-  "flags": []
+  "flags": [
+    {
+      "level": "warn",
+      "code": "too_hard",
+      "msg": "NP 193W above the 186W ceiling for this ride"
+    },
+    {
+      "level": "info",
+      "code": "decoupling",
+      "msg": "HR/power decoupling 5.8% (aerobic durability limit)"
+    }
+  ]
 }
