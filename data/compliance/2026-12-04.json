@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-04",
+  "weekday": "Fri",
+  "plan_week": 8,
+  "phase": "Base 2",
+  "week_kind": "load",
+  "sessions": [
+    {
+      "activity_id": "i217963204",
+      "name": "Run",
+      "actual_date": "2026-12-04",
+      "planned_date": "2026-12-04",
+      "moved": false,
+      "kind": "run_easy",
+      "planned_min": 30,
+      "actual_min": 30.1,
+      "duration_ratio": 1.0,
+      "avg_hr": 135,
+      "max_hr": 148,
+      "load": 23,
+      "rpe": 4,
+      "feel": null,
+      "notes": null,
+      "distance_km": 5.74,
+      "pace_s_per_km": 314.0,
+      "flags": [],
+      "planned_id": "w08-fri-run-1",
+      "planned_title": "Easy run",
+      "sport": "Run"
+    },
+    {
+      "activity_id": "i218036709",
+      "name": "Swim",
+      "actual_date": "2026-12-04",
+      "planned_date": "2026-12-04",
+      "moved": false,
+      "kind": "swim_aerobic",
+      "planned_min": 60,
+      "actual_min": 51.5,
+      "duration_ratio": 0.86,
+      "avg_hr": 132,
+      "max_hr": 143,
+      "load": 57,
+      "rpe": 4,
+      "feel": null,
+      "notes": null,
+      "distance_m": 3000.0,
+      "pace_s_per_100m": 102.9,
+      "pace": "1:43",
+      "flags": [],
+      "planned_id": "w08-fri-swim-1",
+      "planned_title": "Long aerobic swim",
+      "sport": "Swim"
+    }
+  ],
+  "missed_so_far_this_week": [],
+  "still_to_do_this_week": [
+    {
+      "id": "w08-sat-bike-1",
+      "date": "2026-12-05",
+      "sport": "Bike",
+      "title": "Long ride",
+      "duration_min": 165
+    },
+    {
+      "id": "w08-sun-swim-1",
+      "date": "2026-12-06",
+      "sport": "Swim",
+      "title": "Aerobic endurance",
+      "duration_min": 60
+    },
+    {
+      "id": "w08-sun-run-1",
+      "date": "2026-12-06",
+      "sport": "Run",
+      "title": "Easy run",
+      "duration_min": 30
+    }
+  ],
+  "week_to_date": {
+    "actual_hours": 6.33,
+    "planned_hours_to_date": 6.33,
+    "planned_hours_week": 10.58,
+    "by_sport_actual_h": {
+      "Run": 1.49,
+      "Bike": 1.23,
+      "Strength": 1.88,
+      "Swim": 1.73
+    },
+    "by_sport_planned_h": {
+      "Bike": 4.75,
+      "Strength": 1.42,
+      "Swim": 3.0,
+      "Run": 1.42
+    },
+    "run_km": 15.8,
+    "prev_week_run_km": 14.31,
+    "swims": 2
+  },
+  "wellness": {
+    "resting_hr_baseline": 53,
+    "resting_hr_recent": [
+      null,
+      53
+    ],
+    "hrv_baseline": 32.0,
+    "hrv_recent": [
+      null,
+      39.0
+    ],
+    "ctl": 54.2,
+    "atl": 71.3,
+    "tsb": -17.1
+  },
+  "flags": []
+}
