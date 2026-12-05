@@ -50,17 +50,34 @@
       "planned_id": "w08-sat-bike-1",
       "planned_title": "Long ride",
       "sport": "Bike"
+    },
+    {
+      "activity_id": "i218436923",
+      "name": "Swim",
+      "actual_date": "2026-12-05",
+      "planned_date": "2026-12-06",
+      "moved": true,
+      "kind": "swim_aerobic",
+      "planned_min": 60,
+      "actual_min": 52.4,
+      "duration_ratio": 0.87,
+      "avg_hr": 137,
+      "max_hr": 148,
+      "load": 55,
+      "rpe": null,
+      "feel": null,
+      "notes": null,
+      "distance_m": 3000.0,
+      "pace_s_per_100m": 104.8,
+      "pace": "1:45",
+      "flags": [],
+      "planned_id": "w08-sun-swim-1",
+      "planned_title": "Aerobic endurance",
+      "sport": "Swim"
     }
   ],
   "missed_so_far_this_week": [],
   "still_to_do_this_week": [
-    {
-      "id": "w08-sun-swim-1",
-      "date": "2026-12-06",
-      "sport": "Swim",
-      "title": "Aerobic endurance",
-      "duration_min": 60
-    },
     {
       "id": "w08-sun-run-1",
       "date": "2026-12-06",
@@ -70,14 +87,14 @@
     }
   ],
   "week_to_date": {
-    "actual_hours": 9.11,
+    "actual_hours": 9.98,
     "planned_hours_to_date": 9.08,
     "planned_hours_week": 10.58,
     "by_sport_actual_h": {
       "Run": 1.49,
       "Bike": 4.01,
       "Strength": 1.88,
-      "Swim": 1.73
+      "Swim": 2.6
     },
     "by_sport_planned_h": {
       "Bike": 4.75,
@@ -87,7 +104,7 @@
     },
     "run_km": 15.8,
     "prev_week_run_km": 14.31,
-    "swims": 2
+    "swims": 3
   },
   "wellness": {
     "resting_hr_baseline": 53,
@@ -100,9 +117,9 @@
       null,
       29.0
     ],
-    "ctl": 57.1,
-    "atl": 85.4,
-    "tsb": -28.3
+    "ctl": 58.4,
+    "atl": 92.7,
+    "tsb": -34.3
   },
   "flags": [
     {
