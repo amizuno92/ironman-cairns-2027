@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-06",
+  "weekday": "Sun",
+  "plan_week": 8,
+  "phase": "Base 2",
+  "week_kind": "load",
+  "sessions": [],
+  "missed_so_far_this_week": [
+    {
+      "id": "w08-sun-run-1",
+      "date": "2026-12-06",
+      "sport": "Run",
+      "title": "Easy run",
+      "duration_min": 30
+    }
+  ],
+  "still_to_do_this_week": [],
+  "week_to_date": {
+    "actual_hours": 9.98,
+    "planned_hours_to_date": 10.58,
+    "planned_hours_week": 10.58,
+    "by_sport_actual_h": {
+      "Run": 1.49,
+      "Bike": 4.01,
+      "Strength": 1.88,
+      "Swim": 2.6
+    },
+    "by_sport_planned_h": {
+      "Bike": 4.75,
+      "Strength": 1.42,
+      "Swim": 3.0,
+      "Run": 1.42
+    },
+    "run_km": 15.8,
+    "prev_week_run_km": 14.31,
+    "swims": 3
+  },
+  "wellness": {
+    "resting_hr_baseline": 53.0,
+    "resting_hr_recent": [
+      null,
+      null
+    ],
+    "hrv_baseline": 30.5,
+    "hrv_recent": [
+      null,
+      null
+    ],
+    "ctl": 57.0,
+    "atl": 80.3,
+    "tsb": -23.3
+  },
+  "flags": []
+}
