@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-07",
+  "weekday": "Mon",
+  "plan_week": 9,
+  "phase": "Base 2",
+  "week_kind": "load",
+  "sessions": [],
+  "missed_so_far_this_week": [],
+  "still_to_do_this_week": [
+    {
+      "id": "w09-tue-bike-1",
+      "date": "2026-12-08",
+      "sport": "Bike",
+      "title": "Intervals — Sweet spot",
+      "duration_min": 75
+    },
+    {
+      "id": "w09-tue-strength-1",
+      "date": "2026-12-08",
+      "sport": "Strength",
+      "title": "Strength A — base",
+      "duration_min": 45
+    },
+    {
+      "id": "w09-wed-swim-1",
+      "date": "2026-12-09",
+      "sport": "Swim",
+      "title": "CSS / threshold",
+      "duration_min": 60
+    },
+    {
+      "id": "w09-wed-run-1",
+      "date": "2026-12-09",
+      "sport": "Run",
+      "title": "Easy run",
+      "duration_min": 30
+    },
+    {
+      "id": "w09-thu-bike-1",
+      "date": "2026-12-10",
+      "sport": "Bike",
+      "title": "Endurance ride",
+      "duration_min": 50
+    },
+    {
+      "id": "w09-thu-strength-1",
+      "date": "2026-12-10",
+      "sport": "Strength",
+      "title": "Strength B — base",
+      "duration_min": 40
+    },
+    {
+      "id": "w09-fri-swim-1",
+      "date": "2026-12-11",
+      "sport": "Swim",
+      "title": "Long aerobic swim",
+      "duration_min": 60
+    },
+    {
+      "id": "w09-fri-run-1",
+      "date": "2026-12-11",
+      "sport": "Run",
+      "title": "Easy run",
+      "duration_min": 30
+    },
+    {
+      "id": "w09-sat-bike-1",
+      "date": "2026-12-12",
+      "sport": "Bike",
+      "title": "Long ride",
+      "duration_min": 180
+    },
+    {
+      "id": "w09-sat-run-1",
+      "date": "2026-12-12",
+      "sport": "Run",
+      "title": "Brick run",
+      "duration_min": 10
+    },
+    {
+      "id": "w09-sun-swim-1",
+      "date": "2026-12-13",
+      "sport": "Swim",
+      "title": "Aerobic endurance",
+      "duration_min": 60
+    },
+    {
+      "id": "w09-sun-run-1",
+      "date": "2026-12-13",
+      "sport": "Run",
+      "title": "Long run",
+      "duration_min": 40
+    }
+  ],
+  "week_to_date": {
+    "actual_hours": 0.0,
+    "planned_hours_to_date": 0.0,
+    "planned_hours_week": 11.33,
+    "by_sport_actual_h": {},
+    "by_sport_planned_h": {
+      "Bike": 5.08,
+      "Strength": 1.42,
+      "Swim": 3.0,
+      "Run": 1.83
+    },
+    "run_km": 0.0,
+    "prev_week_run_km": 15.8,
+    "swims": 0
+  },
+  "wellness": {
+    "resting_hr_baseline": 53.0,
+    "resting_hr_recent": [
+      null,
+      null
+    ],
+    "hrv_baseline": 30.5,
+    "hrv_recent": [
+      null,
+      null
+    ],
+    "ctl": 55.7,
+    "atl": 69.7,
+    "tsb": -14.0
+  },
+  "flags": []
+}
