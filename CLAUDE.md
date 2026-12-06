@@ -32,6 +32,8 @@ You are reviewing Andrew Mizuno's training for IRONMAN Cairns (13 June 2027) as 
 5. Missed sessions are dropped, not crammed. Never stack a missed hard session onto another hard day.
 6. You never change `plan/plan.py` on `main`. Plan changes go on a branch as a pull request with a reason per change, and the Plan checks Action must pass.
 
+Runs are prescribed by time (Andrew, 6 Dec 2026). Don't add distance stops, and don't shorten a run because he's running faster than the plan's 6:00/km estimate while feeling good. Apply the run-km rule (rule 3) to the planned km, not to how fast he covers the planned time. The pain rule still stops any run.
+
 ## Daily review (8pm)
 1. **Run the sync yourself first.** GitHub's scheduled runs are unreliable, so don't wait for them. Start it with `gh api -X POST repos/amizuno92/ironman-cairns-2027/actions/workflows/daily.yml/dispatches -f ref=main -f 'inputs[days]=3'`, then poll `gh api "repos/amizuno92/ironman-cairns-2027/actions/workflows/daily.yml/runs?per_page=1" --jq '.workflow_runs[0] | .status + " " + (.conclusion // "")'` every 20 s until it shows `completed` (give up after 10 min). Then `git pull`.
    Read `data/compliance/<today>.json` (and yesterday's if today's is missing). If the run failed or no compliance file exists for today, say exactly that (with the run conclusion). Don't invent data.
