@@ -1,0 +1,31 @@
+[
+  {
+    "id": "i218872980",
+    "name": "Workout",
+    "type": "Workout",
+    "start_date_local": "2026-12-06T12:07:58",
+    "start_date": "2026-12-06T02:07:58Z",
+    "moving_time": 1766,
+    "elapsed_time": 2123,
+    "distance": 119.03,
+    "average_speed": 0.059,
+    "pace": 0.0674009,
+    "icu_hr_zones": [
+      140,
+      149,
+      157,
+      166,
+      171,
+      176,
+      184
+    ],
+    "device_name": "Watch6,18",
+    "source": "OAUTH_CLIENT",
+    "icu_ctl": 57.023006,
+    "icu_atl": 80.34647,
+    "icu_weight": 80.0,
+    "icu_lap_count": 1,
+    "lthr": 167,
+    "athlete_max_hr": 184
+  }
+]

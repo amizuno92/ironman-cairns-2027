@@ -4,7 +4,23 @@
   "plan_week": 8,
   "phase": "Base 2",
   "week_kind": "load",
-  "sessions": [],
+  "sessions": [
+    {
+      "activity_id": "i218872980",
+      "name": "Workout",
+      "sport": "Strength",
+      "unplanned": true,
+      "actual_min": 29.4,
+      "load": null,
+      "flags": [
+        {
+          "level": "info",
+          "code": "unplanned",
+          "msg": "not in the plan for this week"
+        }
+      ]
+    }
+  ],
   "missed_so_far_this_week": [
     {
       "id": "w08-sun-run-1",
@@ -16,13 +32,13 @@
   ],
   "still_to_do_this_week": [],
   "week_to_date": {
-    "actual_hours": 9.98,
+    "actual_hours": 10.47,
     "planned_hours_to_date": 10.58,
     "planned_hours_week": 10.58,
     "by_sport_actual_h": {
       "Run": 1.49,
       "Bike": 4.01,
-      "Strength": 1.88,
+      "Strength": 2.37,
       "Swim": 2.6
     },
     "by_sport_planned_h": {
@@ -36,19 +52,25 @@
     "swims": 3
   },
   "wellness": {
-    "resting_hr_baseline": 53.0,
+    "resting_hr_baseline": 53,
     "resting_hr_recent": [
       null,
-      null
+      56
     ],
-    "hrv_baseline": 30.5,
+    "hrv_baseline": 32.0,
     "hrv_recent": [
       null,
-      null
+      29.0
     ],
     "ctl": 57.0,
     "atl": 80.3,
     "tsb": -23.3
   },
-  "flags": []
+  "flags": [
+    {
+      "level": "info",
+      "code": "unplanned",
+      "msg": "not in the plan for this week"
+    }
+  ]
 }
