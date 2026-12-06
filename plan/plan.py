@@ -379,7 +379,8 @@ week(8, "Base 2", "load", "First continuous runs (25–30'). Long ride 2h45.", {
 week(9, "Base 2", "load", "Continuous running established (4 runs incl. first brick). Run volume now capped at +10%/wk.", {
     "Mon": [swim_aero(60), strength("A", B, 45)], "Tue": [bike_q(75, 9), run_easy(30)], "Wed": [swim_css(60, "base2")],
     "Thu": [bike_z2(50), strength("B", B, 40), run_easy(30)], "Fri": [swim_end(60)],
-    "Sat": [bike_long(180, 9, B), run_brick(10, B)], "Sun": [run_long(40, B), swim_easy(40)]})
+    "Sat": [bike_long(180, 9, B), run_brick(10, B)], "Sun": [run_long(34, B), swim_easy(40)]})
+# wk 9 long run 40' → 34' (review 6 Dec 2026): planned 17.4 km = +10% on wk 8 actual 15.8 km (hard rule 3).
 # Week 10 was a recovery week; Andrew asked for a load week (23 Nov 2026). The trip (weeks 14–15) is the next easy block.
 week(10, "Base 2", "load", "Load week (was recovery). Sweet spot 2×20'. Watch resting HR/HRV: 7 hard weeks run into the trip.", {
     "Mon": [swim_aero(60), strength("A", B, 45)], "Tue": [bike_q(75, 10), run_easy(30)], "Wed": [swim_css(60, "base2")],
@@ -818,6 +819,20 @@ def weekly_template():
 
 
 weekly_template()
+
+# ---------------- run distance stop, wk 9 (weekly review 6 Dec 2026) ----------------
+# Andrew runs 5:00–5:15/km at HR 135–149, so time-only runs come out ~20% longer than the planned km
+# (wk 8: 15.8 km vs 14.2 planned). In wk 9 every run stops at the planned time OR distance, whichever comes
+# first, so the +10% run-km rule (hard rule 3) holds in practice. Review weekly before extending it.
+def run_distance_stop(weeks=(9,)):
+    for x in SESSIONS:
+        if x["wk"] in weeks and x["sport"] == "Run" and x.get("dist"):
+            x["details"] = (f"STOP at {x['dur']}' or {x['dist']:g} km, whichever comes first "
+                            "(weekly run km is capped at +10%). " + x["details"])
+
+
+run_distance_stop()
+
 for _w in WEEKS:
     SESSIONS[:] = [x for x in SESSIONS if not (x["wk"] == _w and x["sport"] == "Rest" and any(
         y["wk"] == _w and y["day"] == x["day"] and y["sport"] != "Rest" for y in SESSIONS))]
