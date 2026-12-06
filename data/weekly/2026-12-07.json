@@ -1,0 +1,66 @@
+{
+  "week_start": "2026-12-07",
+  "plan_week": 9,
+  "phase": "Base 2",
+  "kind": "load",
+  "focus": "Continuous running established (4 runs incl. first brick). Run volume now capped at +10%/wk.",
+  "planned_hours": 11.34,
+  "actual_hours": 0,
+  "planned_by_sport_h": {
+    "Bike": 5.08,
+    "Strength": 1.42,
+    "Swim": 3.0,
+    "Run": 1.84
+  },
+  "actual_by_sport_h": {},
+  "compliance_pct": 0.0,
+  "sessions_planned": 12,
+  "sessions_done": 0,
+  "missed": [],
+  "intensity": {
+    "endurance_hours": 0.0,
+    "z4plus_min": 0,
+    "z4plus_pct": null,
+    "bike_power_zone_min": {},
+    "hr_zone_min": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "load": 0,
+  "run_km": 0.0,
+  "prev_week_run_km": 15.8,
+  "run_km_change_pct": -100.0,
+  "swims": 0,
+  "fitness": {
+    "resting_hr_baseline": 53.0,
+    "resting_hr_recent": [
+      null,
+      null
+    ],
+    "hrv_baseline": 30.5,
+    "hrv_recent": [
+      null,
+      null
+    ],
+    "ctl": 55.7,
+    "atl": 69.7,
+    "tsb": -14.0
+  },
+  "lift_sessions": [],
+  "tests": [],
+  "flags": [],
+  "next_week": {
+    "week": 10,
+    "start": "2026-12-14",
+    "phase": "Base 2",
+    "kind": "load",
+    "focus": "Load week (was recovery). Sweet spot 2×20'. Watch resting HR/HRV: 7 hard weeks run into the trip.",
+    "planned_hours": 11.98
+  }
+}
