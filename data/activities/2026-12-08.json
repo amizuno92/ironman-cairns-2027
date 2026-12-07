@@ -1,0 +1,102 @@
+[
+  {
+    "id": "i219643195",
+    "name": "Zwift - W9 Tue - Intervals — Sweet spot",
+    "type": "VirtualRide",
+    "start_date_local": "2026-12-08T05:27:30",
+    "start_date": "2026-12-07T19:27:30Z",
+    "moving_time": 1315,
+    "elapsed_time": 1315,
+    "distance": 13159.98,
+    "icu_average_watts": 184,
+    "icu_weighted_avg_watts": 199,
+    "icu_intensity": 76.83398,
+    "icu_ftp": 259,
+    "icu_training_load": 22,
+    "average_heartrate": 117,
+    "max_heartrate": 142,
+    "average_cadence": 83.15598,
+    "average_speed": 9.999,
+    "pace": 10.007589,
+    "decoupling": -21.886654,
+    "icu_efficiency_factor": 1.7008547,
+    "icu_variability_index": 1.0815217,
+    "icu_zone_times": [
+      {
+        "id": "Z1",
+        "secs": 341
+      },
+      {
+        "id": "Z2",
+        "secs": 349
+      },
+      {
+        "id": "Z3",
+        "secs": 579
+      },
+      {
+        "id": "Z4",
+        "secs": 47
+      },
+      {
+        "id": "Z5",
+        "secs": 0
+      },
+      {
+        "id": "Z6",
+        "secs": 0
+      },
+      {
+        "id": "Z7",
+        "secs": 0
+      },
+      {
+        "id": "SS",
+        "secs": 620
+      }
+    ],
+    "icu_hr_zone_times": [
+      876,
+      440,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "icu_hr_zones": [
+      129,
+      144,
+      149,
+      160,
+      165,
+      170,
+      175
+    ],
+    "icu_power_zones": [
+      55,
+      75,
+      90,
+      105,
+      120,
+      150,
+      999
+    ],
+    "interval_summary": [
+      "1x 10m19s 229w"
+    ],
+    "device_name": "ZWIFT H~",
+    "trainer": true,
+    "source": "ZWIFT",
+    "total_elevation_gain": 21.0,
+    "carbs_used": 70,
+    "calories": 231,
+    "icu_ctl": 56.634964,
+    "icu_atl": 72.07768,
+    "icu_weight": 80.0,
+    "icu_lap_count": 8,
+    "polarization_index": 0.0,
+    "lthr": 161,
+    "athlete_max_hr": 175
+  }
+]
