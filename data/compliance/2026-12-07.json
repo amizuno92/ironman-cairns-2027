@@ -4,7 +4,55 @@
   "plan_week": 9,
   "phase": "Base 2",
   "week_kind": "load",
-  "sessions": [],
+  "sessions": [
+    {
+      "activity_id": "i219224564",
+      "name": "Run",
+      "actual_date": "2026-12-07",
+      "planned_date": "2026-12-09",
+      "moved": true,
+      "kind": "run_easy",
+      "planned_min": 30,
+      "actual_min": 30.1,
+      "duration_ratio": 1.0,
+      "avg_hr": 132,
+      "max_hr": 146,
+      "load": 20,
+      "rpe": 4,
+      "feel": null,
+      "notes": null,
+      "distance_km": 5.74,
+      "pace_s_per_km": 314.0,
+      "flags": [],
+      "planned_id": "w09-wed-run-1",
+      "planned_title": "Easy run",
+      "sport": "Run"
+    },
+    {
+      "activity_id": "i219313197",
+      "name": "Swim",
+      "actual_date": "2026-12-07",
+      "planned_date": "2026-12-09",
+      "moved": true,
+      "kind": "swim_css",
+      "planned_min": 60,
+      "actual_min": 52.1,
+      "duration_ratio": 0.87,
+      "avg_hr": 139,
+      "max_hr": 156,
+      "load": 56,
+      "rpe": null,
+      "feel": null,
+      "notes": null,
+      "distance_m": 3000.0,
+      "pace_s_per_100m": 104.3,
+      "pace": "1:44",
+      "flags": [],
+      "planned_id": "w09-wed-swim-1",
+      "planned_title": "CSS / threshold",
+      "sport": "Swim"
+    }
+  ],
   "missed_so_far_this_week": [],
   "still_to_do_this_week": [
     {
@@ -20,20 +68,6 @@
       "sport": "Strength",
       "title": "Strength A — base",
       "duration_min": 45
-    },
-    {
-      "id": "w09-wed-swim-1",
-      "date": "2026-12-09",
-      "sport": "Swim",
-      "title": "CSS / threshold",
-      "duration_min": 60
-    },
-    {
-      "id": "w09-wed-run-1",
-      "date": "2026-12-09",
-      "sport": "Run",
-      "title": "Easy run",
-      "duration_min": 30
     },
     {
       "id": "w09-thu-bike-1",
@@ -93,34 +127,37 @@
     }
   ],
   "week_to_date": {
-    "actual_hours": 0.0,
+    "actual_hours": 1.37,
     "planned_hours_to_date": 0.0,
     "planned_hours_week": 11.33,
-    "by_sport_actual_h": {},
+    "by_sport_actual_h": {
+      "Run": 0.5,
+      "Swim": 0.87
+    },
     "by_sport_planned_h": {
       "Bike": 5.08,
       "Strength": 1.42,
       "Swim": 3.0,
       "Run": 1.83
     },
-    "run_km": 0.0,
+    "run_km": 5.74,
     "prev_week_run_km": 15.8,
-    "swims": 0
+    "swims": 1
   },
   "wellness": {
-    "resting_hr_baseline": 53.0,
+    "resting_hr_baseline": 53,
     "resting_hr_recent": [
       null,
-      null
+      54
     ],
-    "hrv_baseline": 30.5,
+    "hrv_baseline": 29.0,
     "hrv_recent": [
       null,
-      null
+      57.0
     ],
-    "ctl": 55.7,
-    "atl": 69.7,
-    "tsb": -14.0
+    "ctl": 57.5,
+    "atl": 79.8,
+    "tsb": -22.3
   },
   "flags": []
 }
