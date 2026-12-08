@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-08",
+  "label": "Strength A",
+  "week": 9,
+  "source": "Lift Log artifact",
+  "notes": "All targets except pull-ups (+20, short of 3x8) and curls (17.5, short of 3x10); exact reps not reported.",
+  "exercises": [
+    {
+      "name": "Back Squat",
+      "sets": [
+        {
+          "load": 90,
+          "reps": 6
+        },
+        {
+          "load": 90,
+          "reps": 6
+        },
+        {
+          "load": 90,
+          "reps": 6
+        },
+        {
+          "load": 90,
+          "reps": 6
+        }
+      ],
+      "unit": "kg"
+    },
+    {
+      "name": "Bulgarian Split Squat",
+      "sets": [
+        {
+          "load": 25,
+          "reps": 8
+        },
+        {
+          "load": 25,
+          "reps": 8
+        },
+        {
+          "load": 25,
+          "reps": 8
+        }
+      ],
+      "unit": "kg"
+    },
+    {
+      "name": "Romanian Deadlift",
+      "sets": [
+        {
+          "load": 95,
+          "reps": 6
+        },
+        {
+          "load": 95,
+          "reps": 6
+        },
+        {
+          "load": 95,
+          "reps": 6
+        }
+      ],
+      "unit": "kg"
+    },
+    {
+      "name": "Leg press calf raise",
+      "sets": [
+        {
+          "load": 70,
+          "reps": 12
+        },
+        {
+          "load": 70,
+          "reps": 12
+        },
+        {
+          "load": 70,
+          "reps": 12
+        }
+      ],
+      "unit": "kg"
+    },
+    {
+      "name": "Side Plank",
+      "sets": [
+        {
+          "secs": 55
+        },
+        {
+          "secs": 55
+        },
+        {
+          "secs": 55
+        }
+      ],
+      "unit": "s"
+    },
+    {
+      "name": "Seated Soleus Raise",
+      "sets": [
+        {
+          "load": 70,
+          "reps": 12
+        },
+        {
+          "load": 70,
+          "reps": 12
+        },
+        {
+          "load": 70,
+          "reps": 12
+        }
+      ],
+      "unit": "kg"
+    },
+    {
+      "name": "Tibialis Raise",
+      "sets": [
+        {
+          "load": 0,
+          "reps": 15
+        },
+        {
+          "load": 0,
+          "reps": 15
+        },
+        {
+          "load": 0,
+          "reps": 15
+        }
+      ],
+      "unit": "bw"
+    },
+    {
+      "name": "Pogo Hops",
+      "sets": [
+        {
+          "load": 0,
+          "reps": 20
+        },
+        {
+          "load": 0,
+          "reps": 20
+        },
+        {
+          "load": 0,
+          "reps": 20
+        }
+      ],
+      "unit": "bw"
+    }
+  ]
+}
