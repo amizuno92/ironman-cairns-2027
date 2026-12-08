@@ -108,17 +108,36 @@
       "planned_id": "w09-thu-bike-1",
       "planned_title": "Endurance ride",
       "sport": "Bike"
-    }
-  ],
-  "missed_so_far_this_week": [
+    },
     {
-      "id": "w09-tue-strength-1",
-      "date": "2026-12-08",
-      "sport": "Strength",
-      "title": "Strength A — base",
-      "duration_min": 45
+      "activity_id": "i219752455",
+      "name": "Strength Training",
+      "actual_date": "2026-12-08",
+      "planned_date": "2026-12-08",
+      "moved": false,
+      "kind": "strength",
+      "planned_min": 45,
+      "actual_min": 72.4,
+      "duration_ratio": 1.61,
+      "avg_hr": 97,
+      "max_hr": 146,
+      "load": 16,
+      "rpe": null,
+      "feel": null,
+      "notes": null,
+      "flags": [
+        {
+          "level": "warn",
+          "code": "too_long",
+          "msg": "1h12 vs 45' planned (61% over)"
+        }
+      ],
+      "planned_id": "w09-tue-strength-1",
+      "planned_title": "Strength A — base",
+      "sport": "Strength"
     }
   ],
+  "missed_so_far_this_week": [],
   "still_to_do_this_week": [
     {
       "id": "w09-thu-strength-1",
@@ -171,13 +190,14 @@
     }
   ],
   "week_to_date": {
-    "actual_hours": 1.99,
+    "actual_hours": 3.2,
     "planned_hours_to_date": 2.0,
     "planned_hours_week": 11.33,
     "by_sport_actual_h": {
       "Run": 0.5,
       "Swim": 0.87,
-      "Bike": 0.62
+      "Bike": 0.62,
+      "Strength": 1.21
     },
     "by_sport_planned_h": {
       "Bike": 5.08,
@@ -201,8 +221,8 @@
       33.0
     ],
     "ctl": 56.9,
-    "atl": 73.4,
-    "tsb": -16.5
+    "atl": 75.5,
+    "tsb": -18.7
   },
   "flags": [
     {
@@ -219,6 +239,11 @@
       "level": "info",
       "code": "short",
       "msg": "15' vs 50' planned"
+    },
+    {
+      "level": "warn",
+      "code": "too_long",
+      "msg": "1h12 vs 45' planned (61% over)"
     }
   ]
 }
