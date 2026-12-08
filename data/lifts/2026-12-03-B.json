@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-03",
+  "label": "Strength B",
+  "week": 8,
+  "source": "Lift Log artifact",
+  "notes": "All targets hit (reported 8 Dec).",
+  "exercises": [
+    {
+      "name": "Pendulum Squat",
+      "sets": [
+        {
+          "load": 22.5,
+          "reps": 10
+        },
+        {
+          "load": 22.5,
+          "reps": 10
+        },
+        {
+          "load": 22.5,
+          "reps": 10
+        }
+      ],
+      "unit": "kg"
+    },
+    {
+      "name": "Hip Thrust",
+      "sets": [
+        {
+          "load": 72.7,
+          "reps": 10
+        },
+        {
+          "load": 72.7,
+          "reps": 10
+        },
+        {
+          "load": 72.7,
+          "reps": 10
+        }
+      ],
+      "unit": "kg"
+    },
+    {
+      "name": "Step-up",
+      "sets": [
+        {
+          "load": 30,
+          "reps": 8
+        },
+        {
+          "load": 30,
+          "reps": 8
+        }
+      ],
+      "unit": "kg"
+    },
+    {
+      "name": "Single-leg Romanian Deadlift",
+      "sets": [
+        {
+          "load": 15,
+          "reps": 8
+        },
+        {
+          "load": 15,
+          "reps": 8
+        },
+        {
+          "load": 15,
+          "reps": 8
+        }
+      ],
+      "unit": "kg"
+    },
+    {
+      "name": "Dumbbell Overhead Press",
+      "sets": [
+        {
+          "load": 30,
+          "reps": 8
+        },
+        {
+          "load": 30,
+          "reps": 8
+        },
+        {
+          "load": 30,
+          "reps": 8
+        }
+      ],
+      "unit": "kg"
+    },
+    {
+      "name": "Lateral Raises",
+      "sets": [
+        {
+          "load": 12.5,
+          "reps": 14
+        },
+        {
+          "load": 12.5,
+          "reps": 14
+        },
+        {
+          "load": 12.5,
+          "reps": 14
+        }
+      ],
+      "unit": "kg"
+    },
+    {
+      "name": "Tricep Pushdown",
+      "sets": [
+        {
+          "load": 24.9,
+          "reps": 12
+        },
+        {
+          "load": 24.9,
+          "reps": 12
+        },
+        {
+          "load": 24.9,
+          "reps": 12
+        }
+      ],
+      "unit": "kg"
+    },
+    {
+      "name": "Pallof Press",
+      "sets": [
+        {
+          "load": 13.6,
+          "reps": 12
+        },
+        {
+          "load": 13.6,
+          "reps": 12
+        },
+        {
+          "load": 13.6,
+          "reps": 12
+        }
+      ],
+      "unit": "kg"
+    }
+  ]
+}

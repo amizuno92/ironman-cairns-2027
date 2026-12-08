@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-01",
+  "label": "Strength A",
+  "week": 8,
+  "source": "Lift Log artifact",
+  "notes": "All targets hit (reported 8 Dec).",
+  "exercises": [
+    {
+      "name": "Back Squat",
+      "sets": [
+        {
+          "load": 85,
+          "reps": 6
+        },
+        {
+          "load": 85,
+          "reps": 6
+        },
+        {
+          "load": 85,
+          "reps": 6
+        },
+        {
+          "load": 85,
+          "reps": 6
+        }
+      ],
+      "unit": "kg"
+    },
+    {
+      "name": "Bulgarian Split Squat",
+      "sets": [
+        {
+          "load": 22.5,
+          "reps": 8
+        },
+        {
+          "load": 22.5,
+          "reps": 8
+        },
+        {
+          "load": 22.5,
+          "reps": 8
+        }
+      ],
+      "unit": "kg"
+    },
+    {
+      "name": "Romanian Deadlift",
+      "sets": [
+        {
+          "load": 90,
+          "reps": 6
+        },
+        {
+          "load": 90,
+          "reps": 6
+        },
+        {
+          "load": 90,
+          "reps": 6
+        }
+      ],
+      "unit": "kg"
+    },
+    {
+      "name": "Pull-up",
+      "sets": [
+        {
+          "load": 17.5,
+          "reps": 8
+        },
+        {
+          "load": 17.5,
+          "reps": 8
+        },
+        {
+          "load": 17.5,
+          "reps": 8
+        }
+      ],
+      "unit": "kg"
+    },
+    {
+      "name": "Leg press calf raise",
+      "sets": [
+        {
+          "load": 60,
+          "reps": 12
+        },
+        {
+          "load": 60,
+          "reps": 12
+        },
+        {
+          "load": 60,
+          "reps": 12
+        }
+      ],
+      "unit": "kg"
+    },
+    {
+      "name": "Bicep Curl",
+      "sets": [
+        {
+          "load": 17.5,
+          "reps": 8
+        },
+        {
+          "load": 17.5,
+          "reps": 8
+        },
+        {
+          "load": 17.5,
+          "reps": 8
+        }
+      ],
+      "unit": "kg"
+    },
+    {
+      "name": "Side Plank",
+      "sets": [
+        {
+          "secs": 50
+        },
+        {
+          "secs": 50
+        },
+        {
+          "secs": 50
+        }
+      ],
+      "unit": "s"
+    },
+    {
+      "name": "Seated Soleus Raise",
+      "sets": [
+        {
+          "load": 65,
+          "reps": 12
+        },
+        {
+          "load": 65,
+          "reps": 12
+        },
+        {
+          "load": 65,
+          "reps": 12
+        }
+      ],
+      "unit": "kg"
+    },
+    {
+      "name": "Tibialis Raise",
+      "sets": [
+        {
+          "load": 0,
+          "reps": 15
+        },
+        {
+          "load": 0,
+          "reps": 15
+        },
+        {
+          "load": 0,
+          "reps": 15
+        }
+      ],
+      "unit": "bw"
+    },
+    {
+      "name": "Pogo Hops",
+      "sets": [
+        {
+          "load": 0,
+          "reps": 20
+        },
+        {
+          "load": 0,
+          "reps": 20
+        },
+        {
+          "load": 0,
+          "reps": 20
+        }
+      ],
+      "unit": "bw"
+    }
+  ]
+}
