@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-11",
+  "weekday": "Fri",
+  "plan_week": 9,
+  "phase": "Base 2",
+  "week_kind": "load",
+  "sessions": [
+    {
+      "activity_id": "i221064748",
+      "name": "Morning Run",
+      "actual_date": "2026-12-11",
+      "planned_date": "2026-12-11",
+      "moved": false,
+      "kind": "run_easy",
+      "planned_min": 30,
+      "actual_min": 40.1,
+      "duration_ratio": 1.34,
+      "avg_hr": null,
+      "max_hr": null,
+      "load": null,
+      "rpe": null,
+      "feel": null,
+      "notes": null,
+      "distance_km": 7.9,
+      "pace_s_per_km": 305.0,
+      "flags": [
+        {
+          "level": "warn",
+          "code": "too_long",
+          "msg": "40' vs 30' planned (34% over)"
+        }
+      ],
+      "planned_id": "w09-fri-run-1",
+      "planned_title": "Easy run",
+      "sport": "Run"
+    }
+  ],
+  "missed_so_far_this_week": [
+    {
+      "id": "w09-fri-swim-1",
+      "date": "2026-12-11",
+      "sport": "Swim",
+      "title": "Long aerobic swim",
+      "duration_min": 60
+    }
+  ],
+  "still_to_do_this_week": [
+    {
+      "id": "w09-sat-bike-1",
+      "date": "2026-12-12",
+      "sport": "Bike",
+      "title": "Long ride",
+      "duration_min": 180
+    },
+    {
+      "id": "w09-sat-run-1",
+      "date": "2026-12-12",
+      "sport": "Run",
+      "title": "Brick run",
+      "duration_min": 10
+    },
+    {
+      "id": "w09-sun-swim-1",
+      "date": "2026-12-13",
+      "sport": "Swim",
+      "title": "Aerobic endurance",
+      "duration_min": 60
+    },
+    {
+      "id": "w09-sun-run-1",
+      "date": "2026-12-13",
+      "sport": "Run",
+      "title": "Long run",
+      "duration_min": 40
+    }
+  ],
+  "week_to_date": {
+    "actual_hours": 6.54,
+    "planned_hours_to_date": 6.5,
+    "planned_hours_week": 11.33,
+    "by_sport_actual_h": {
+      "Run": 1.67,
+      "Swim": 0.87,
+      "Bike": 1.71,
+      "Strength": 2.3
+    },
+    "by_sport_planned_h": {
+      "Bike": 5.08,
+      "Strength": 1.42,
+      "Swim": 3.0,
+      "Run": 1.83
+    },
+    "run_km": 19.13,
+    "prev_week_run_km": 15.8,
+    "swims": 1
+  },
+  "wellness": {
+    "resting_hr_baseline": 53,
+    "resting_hr_recent": [
+      null,
+      53
+    ],
+    "hrv_baseline": 29.0,
+    "hrv_recent": [
+      null,
+      37.0
+    ],
+    "ctl": 56.1,
+    "atl": 66.0,
+    "tsb": -9.9
+  },
+  "flags": [
+    {
+      "level": "warn",
+      "code": "too_long",
+      "msg": "40' vs 30' planned (34% over)"
+    },
+    {
+      "level": "warn",
+      "code": "run_km_jump",
+      "msg": "run 19.1 km vs 15.8 km last week (>10%)"
+    }
+  ]
+}
