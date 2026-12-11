@@ -33,17 +33,33 @@
       "planned_id": "w09-fri-run-1",
       "planned_title": "Easy run",
       "sport": "Run"
-    }
-  ],
-  "missed_so_far_this_week": [
+    },
     {
-      "id": "w09-fri-swim-1",
-      "date": "2026-12-11",
-      "sport": "Swim",
-      "title": "Long aerobic swim",
-      "duration_min": 60
+      "activity_id": "i221122517",
+      "name": "Lunch Swim",
+      "actual_date": "2026-12-11",
+      "planned_date": "2026-12-11",
+      "moved": false,
+      "kind": "swim_aerobic",
+      "planned_min": 60,
+      "actual_min": 49.0,
+      "duration_ratio": 0.82,
+      "avg_hr": null,
+      "max_hr": null,
+      "load": 63,
+      "rpe": null,
+      "feel": null,
+      "notes": null,
+      "distance_m": 3000.0,
+      "pace_s_per_100m": 98.0,
+      "pace": "1:38",
+      "flags": [],
+      "planned_id": "w09-fri-swim-1",
+      "planned_title": "Long aerobic swim",
+      "sport": "Swim"
     }
   ],
+  "missed_so_far_this_week": [],
   "still_to_do_this_week": [
     {
       "id": "w09-sat-bike-1",
@@ -75,12 +91,12 @@
     }
   ],
   "week_to_date": {
-    "actual_hours": 6.54,
+    "actual_hours": 7.36,
     "planned_hours_to_date": 6.5,
     "planned_hours_week": 11.33,
     "by_sport_actual_h": {
       "Run": 1.67,
-      "Swim": 0.87,
+      "Swim": 1.69,
       "Bike": 1.71,
       "Strength": 2.3
     },
@@ -92,7 +108,7 @@
     },
     "run_km": 19.13,
     "prev_week_run_km": 15.8,
-    "swims": 1
+    "swims": 2
   },
   "wellness": {
     "resting_hr_baseline": 53,
@@ -105,9 +121,9 @@
       null,
       37.0
     ],
-    "ctl": 56.9,
-    "atl": 70.6,
-    "tsb": -13.7
+    "ctl": 58.4,
+    "atl": 79.0,
+    "tsb": -20.6
   },
   "flags": [
     {
