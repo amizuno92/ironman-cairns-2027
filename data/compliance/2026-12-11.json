@@ -17,7 +17,7 @@
       "duration_ratio": 1.34,
       "avg_hr": null,
       "max_hr": null,
-      "load": null,
+      "load": 35,
       "rpe": null,
       "feel": null,
       "notes": null,
@@ -105,9 +105,9 @@
       null,
       37.0
     ],
-    "ctl": 56.1,
-    "atl": 66.0,
-    "tsb": -9.9
+    "ctl": 56.9,
+    "atl": 70.6,
+    "tsb": -13.7
   },
   "flags": [
     {
