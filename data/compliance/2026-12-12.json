@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-12",
+  "weekday": "Sat",
+  "plan_week": 9,
+  "phase": "Base 2",
+  "week_kind": "load",
+  "sessions": [
+    {
+      "activity_id": "i221465026",
+      "name": "Gold Coast Road Cycling",
+      "actual_date": "2026-12-12",
+      "planned_date": "2026-12-12",
+      "moved": false,
+      "kind": "bike_long",
+      "planned_min": 180,
+      "actual_min": 197.6,
+      "duration_ratio": 1.1,
+      "avg_hr": 135,
+      "max_hr": 153,
+      "load": 197,
+      "rpe": null,
+      "feel": null,
+      "notes": null,
+      "avg_w": 166,
+      "np_w": 187,
+      "if": 0.77,
+      "decoupling_pct": 1.7,
+      "zone_secs": {
+        "Z1": 3050,
+        "Z2": 3813,
+        "Z3": 2684,
+        "Z4": 1097,
+        "Z5": 492,
+        "Z6": 444,
+        "Z7": 275,
+        "SS": 1545
+      },
+      "flags": [],
+      "planned_id": "w09-sat-bike-1",
+      "planned_title": "Long ride",
+      "sport": "Bike"
+    },
+    {
+      "activity_id": "i221469871",
+      "name": "Run",
+      "actual_date": "2026-12-12",
+      "planned_date": "2026-12-12",
+      "moved": false,
+      "kind": "brick",
+      "planned_min": 10,
+      "actual_min": 10.0,
+      "duration_ratio": 1.0,
+      "avg_hr": 144,
+      "max_hr": 155,
+      "load": 10,
+      "rpe": 5,
+      "feel": null,
+      "notes": null,
+      "distance_km": 1.91,
+      "pace_s_per_km": 315.0,
+      "flags": [],
+      "planned_id": "w09-sat-run-1",
+      "planned_title": "Brick run",
+      "sport": "Run"
+    }
+  ],
+  "missed_so_far_this_week": [],
+  "still_to_do_this_week": [
+    {
+      "id": "w09-sun-swim-1",
+      "date": "2026-12-13",
+      "sport": "Swim",
+      "title": "Aerobic endurance",
+      "duration_min": 60
+    },
+    {
+      "id": "w09-sun-run-1",
+      "date": "2026-12-13",
+      "sport": "Run",
+      "title": "Long run",
+      "duration_min": 40
+    }
+  ],
+  "week_to_date": {
+    "actual_hours": 10.82,
+    "planned_hours_to_date": 9.67,
+    "planned_hours_week": 11.33,
+    "by_sport_actual_h": {
+      "Run": 1.84,
+      "Swim": 1.69,
+      "Bike": 5.0,
+      "Strength": 2.3
+    },
+    "by_sport_planned_h": {
+      "Bike": 5.08,
+      "Strength": 1.42,
+      "Swim": 3.0,
+      "Run": 1.83
+    },
+    "run_km": 21.04,
+    "prev_week_run_km": 15.8,
+    "swims": 2
+  },
+  "wellness": {
+    "resting_hr_baseline": 53.0,
+    "resting_hr_recent": [
+      null,
+      null
+    ],
+    "hrv_baseline": 31.0,
+    "hrv_recent": [
+      null,
+      null
+    ],
+    "ctl": 61.9,
+    "atl": 96.0,
+    "tsb": -34.2
+  },
+  "flags": [
+    {
+      "level": "warn",
+      "code": "run_km_jump",
+      "msg": "run 21.0 km vs 15.8 km last week (>10%)"
+    }
+  ]
+}

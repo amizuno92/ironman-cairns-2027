@@ -1,0 +1,158 @@
+[
+  {
+    "id": "i221465026",
+    "name": "Gold Coast Road Cycling",
+    "type": "Ride",
+    "start_date_local": "2026-12-12T04:30:44",
+    "start_date": "2026-12-11T18:30:44Z",
+    "moving_time": 11855,
+    "elapsed_time": 12265,
+    "distance": 100759.22,
+    "icu_average_watts": 166,
+    "icu_weighted_avg_watts": 187,
+    "icu_intensity": 77.27273,
+    "icu_ftp": 242,
+    "icu_training_load": 197,
+    "average_heartrate": 135,
+    "max_heartrate": 153,
+    "average_cadence": 86.56348,
+    "average_speed": 8.499,
+    "pace": 8.499302,
+    "decoupling": 1.6819075,
+    "icu_efficiency_factor": 1.3851852,
+    "icu_variability_index": 1.126506,
+    "icu_zone_times": [
+      {
+        "id": "Z1",
+        "secs": 3050
+      },
+      {
+        "id": "Z2",
+        "secs": 3813
+      },
+      {
+        "id": "Z3",
+        "secs": 2684
+      },
+      {
+        "id": "Z4",
+        "secs": 1097
+      },
+      {
+        "id": "Z5",
+        "secs": 492
+      },
+      {
+        "id": "Z6",
+        "secs": 444
+      },
+      {
+        "id": "Z7",
+        "secs": 275
+      },
+      {
+        "id": "SS",
+        "secs": 1545
+      }
+    ],
+    "icu_hr_zone_times": [
+      1918,
+      9173,
+      697,
+      67,
+      0,
+      0,
+      0
+    ],
+    "icu_hr_zones": [
+      129,
+      144,
+      149,
+      160,
+      165,
+      170,
+      175
+    ],
+    "icu_power_zones": [
+      55,
+      75,
+      90,
+      105,
+      120,
+      150,
+      999
+    ],
+    "interval_summary": [
+      "15x 8s 396w",
+      "1x 20s 383w",
+      "1x 5m4s 185w",
+      "1x 15s 372w",
+      "2x 25s 387w",
+      "1x 10s 491w",
+      "1x 32s 401w"
+    ],
+    "device_name": "Garmin Edge 840",
+    "source": "GARMIN_CONNECT",
+    "total_elevation_gain": 412.0,
+    "carbs_used": 421,
+    "calories": 2281,
+    "icu_ctl": 61.874775,
+    "icu_atl": 96.04446,
+    "icu_weight": 80.0,
+    "icu_lap_count": 1,
+    "polarization_index": 1.27,
+    "lthr": 161,
+    "athlete_max_hr": 175
+  },
+  {
+    "id": "i221469871",
+    "name": "Run",
+    "type": "Run",
+    "start_date_local": "2026-12-12T07:58:20",
+    "start_date": "2026-12-11T21:58:20Z",
+    "moving_time": 602,
+    "elapsed_time": 603,
+    "distance": 1913.45,
+    "icu_intensity": 77.33089,
+    "icu_training_load": 10,
+    "average_heartrate": 144,
+    "max_heartrate": 155,
+    "average_cadence": 82.82119,
+    "average_speed": 3.207,
+    "pace": 3.1784883,
+    "icu_hr_zone_times": [
+      93,
+      390,
+      121,
+      0,
+      0,
+      0,
+      0
+    ],
+    "icu_hr_zones": [
+      140,
+      149,
+      157,
+      166,
+      171,
+      176,
+      184
+    ],
+    "interval_summary": [
+      "2x 5m2s 144bpm"
+    ],
+    "icu_rpe": 5,
+    "session_rpe": 50,
+    "device_name": "Watch6,18",
+    "source": "OAUTH_CLIENT",
+    "total_elevation_gain": 3.7881439,
+    "calories": 147,
+    "icu_ctl": 61.874775,
+    "icu_atl": 96.04446,
+    "icu_weight": 80.0,
+    "icu_lap_count": 2,
+    "polarization_index": 0.0,
+    "lthr": 167,
+    "athlete_max_hr": 184
+  }
+]
