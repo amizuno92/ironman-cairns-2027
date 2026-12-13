@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-13",
+  "weekday": "Sun",
+  "plan_week": 9,
+  "phase": "Base 2",
+  "week_kind": "load",
+  "sessions": [],
+  "missed_so_far_this_week": [
+    {
+      "id": "w09-sun-swim-1",
+      "date": "2026-12-13",
+      "sport": "Swim",
+      "title": "Aerobic endurance",
+      "duration_min": 60
+    },
+    {
+      "id": "w09-sun-run-1",
+      "date": "2026-12-13",
+      "sport": "Run",
+      "title": "Long run",
+      "duration_min": 40
+    }
+  ],
+  "still_to_do_this_week": [],
+  "week_to_date": {
+    "actual_hours": 10.82,
+    "planned_hours_to_date": 11.33,
+    "planned_hours_week": 11.33,
+    "by_sport_actual_h": {
+      "Run": 1.84,
+      "Swim": 1.69,
+      "Bike": 5.0,
+      "Strength": 2.3
+    },
+    "by_sport_planned_h": {
+      "Bike": 5.08,
+      "Strength": 1.42,
+      "Swim": 3.0,
+      "Run": 1.83
+    },
+    "run_km": 21.04,
+    "prev_week_run_km": 15.8,
+    "swims": 2
+  },
+  "wellness": {
+    "resting_hr_baseline": 53,
+    "resting_hr_recent": [
+      null,
+      null
+    ],
+    "hrv_baseline": 29.0,
+    "hrv_recent": [
+      null,
+      null
+    ],
+    "ctl": 60.4,
+    "atl": 83.3,
+    "tsb": -22.8
+  },
+  "flags": [
+    {
+      "level": "warn",
+      "code": "run_km_jump",
+      "msg": "run 21.0 km vs 15.8 km last week (>10%)"
+    }
+  ]
+}
