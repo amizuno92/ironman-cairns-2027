@@ -5,56 +5,160 @@
   "kind": "load",
   "focus": "Continuous running established (4 runs incl. first brick). Run volume now capped at +10%/wk.",
   "planned_hours": 11.34,
-  "actual_hours": 0,
+  "actual_hours": 10.83,
   "planned_by_sport_h": {
     "Bike": 5.08,
     "Strength": 1.42,
     "Swim": 3.0,
     "Run": 1.84
   },
-  "actual_by_sport_h": {},
-  "compliance_pct": 0.0,
+  "actual_by_sport_h": {
+    "Run": 1.84,
+    "Swim": 1.69,
+    "Bike": 5.0,
+    "Strength": 2.3
+  },
+  "compliance_pct": 96.0,
   "sessions_planned": 12,
-  "sessions_done": 0,
-  "missed": [],
+  "sessions_done": 12,
+  "missed": [
+    {
+      "id": "w09-sun-swim-1",
+      "date": "2026-12-13",
+      "sport": "Swim",
+      "title": "Aerobic endurance",
+      "duration_min": 60
+    },
+    {
+      "id": "w09-sun-run-1",
+      "date": "2026-12-13",
+      "sport": "Run",
+      "title": "Long run",
+      "duration_min": 40
+    }
+  ],
   "intensity": {
-    "endurance_hours": 0.0,
-    "z4plus_min": 0,
-    "z4plus_pct": null,
-    "bike_power_zone_min": {},
+    "endurance_hours": 8.52,
+    "z4plus_min": 80,
+    "z4plus_pct": 15.7,
+    "bike_power_zone_min": {
+      "Z1": 85,
+      "Z2": 100,
+      "Z3": 65,
+      "Z4": 25,
+      "Z5": 10,
+      "Z6": 10,
+      "Z7": 5
+    },
     "hr_zone_min": [
-      0,
-      0,
-      0,
-      0,
-      0,
+      313,
+      192,
+      24,
+      16,
+      16,
       0,
       0
     ]
   },
-  "load": 0,
-  "run_km": 0.0,
+  "load": 517,
+  "run_km": 21.04,
   "prev_week_run_km": 15.8,
-  "run_km_change_pct": -100.0,
-  "swims": 0,
+  "run_km_change_pct": 33.2,
+  "swims": 2,
   "fitness": {
-    "resting_hr_baseline": 53.0,
+    "resting_hr_baseline": 53.5,
     "resting_hr_recent": [
       null,
-      null
+      64
     ],
-    "hrv_baseline": 30.5,
+    "hrv_baseline": 29.0,
     "hrv_recent": [
       null,
-      null
+      31.0
     ],
-    "ctl": 55.7,
-    "atl": 69.7,
-    "tsb": -14.0
+    "ctl": 60.4,
+    "atl": 83.3,
+    "tsb": -22.8
   },
-  "lift_sessions": [],
+  "lift_sessions": [
+    "2026-12-10-B.json",
+    "2026-12-08-A.json"
+  ],
   "tests": [],
-  "flags": [],
+  "flags": [
+    {
+      "level": "info",
+      "code": "short",
+      "msg": "22' vs 75' planned",
+      "date": "2026-12-08"
+    },
+    {
+      "level": "warn",
+      "code": "reps_missed",
+      "msg": "1/3 reps completed",
+      "date": "2026-12-08"
+    },
+    {
+      "level": "info",
+      "code": "short",
+      "msg": "15' vs 50' planned",
+      "date": "2026-12-08"
+    },
+    {
+      "level": "warn",
+      "code": "too_long",
+      "msg": "1h12 vs 45' planned (61% over)",
+      "date": "2026-12-08"
+    },
+    {
+      "level": "warn",
+      "code": "hrv_down",
+      "msg": "HRV [21.0, 22.0] vs baseline 31.0 for 2 days",
+      "date": "2026-12-09"
+    },
+    {
+      "level": "warn",
+      "code": "too_long",
+      "msg": "1h05 vs 50' planned (31% over)",
+      "date": "2026-12-10"
+    },
+    {
+      "level": "info",
+      "code": "z4plus",
+      "msg": "11' at Z4+ in an easy ride",
+      "date": "2026-12-10"
+    },
+    {
+      "level": "warn",
+      "code": "too_long",
+      "msg": "1h05 vs 40' planned (64% over)",
+      "date": "2026-12-10"
+    },
+    {
+      "level": "warn",
+      "code": "too_long",
+      "msg": "40' vs 30' planned (34% over)",
+      "date": "2026-12-11"
+    },
+    {
+      "level": "warn",
+      "code": "run_km_jump",
+      "msg": "run 19.1 km vs 15.8 km last week (>10%)",
+      "date": "2026-12-11"
+    },
+    {
+      "level": "warn",
+      "code": "run_km_jump",
+      "msg": "run 21.0 km vs 15.8 km last week (>10%)",
+      "date": "2026-12-12"
+    },
+    {
+      "level": "warn",
+      "code": "run_km_jump",
+      "msg": "run 21.0 km vs 15.8 km last week (>10%)",
+      "date": "2026-12-13"
+    }
+  ],
   "next_week": {
     "week": 10,
     "start": "2026-12-14",
