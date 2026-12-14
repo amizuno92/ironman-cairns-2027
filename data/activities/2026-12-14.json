@@ -1,0 +1,54 @@
+[
+  {
+    "id": "i222283153",
+    "name": "Run",
+    "type": "Run",
+    "start_date_local": "2026-12-14T04:42:08",
+    "start_date": "2026-12-13T18:42:08Z",
+    "moving_time": 1801,
+    "elapsed_time": 1802,
+    "distance": 5178.27,
+    "icu_intensity": 63.227993,
+    "icu_training_load": 20,
+    "average_heartrate": 117,
+    "max_heartrate": 184,
+    "average_cadence": 81.82696,
+    "average_speed": 2.923,
+    "pace": 2.8752193,
+    "icu_hr_zone_times": [
+      1533,
+      14,
+      12,
+      12,
+      8,
+      7,
+      11
+    ],
+    "icu_hr_zones": [
+      140,
+      149,
+      157,
+      166,
+      171,
+      176,
+      184
+    ],
+    "interval_summary": [
+      "5x 5m47s 115bpm",
+      "1x 66s 124bpm"
+    ],
+    "icu_rpe": 4,
+    "session_rpe": 120,
+    "device_name": "Watch6,18",
+    "source": "OAUTH_CLIENT",
+    "total_elevation_gain": 40.35888,
+    "calories": 368,
+    "icu_ctl": 59.467976,
+    "icu_atl": 74.83767,
+    "icu_weight": 80.0,
+    "icu_lap_count": 6,
+    "polarization_index": 2.02,
+    "lthr": 167,
+    "athlete_max_hr": 184
+  }
+]
