@@ -852,6 +852,13 @@ def gym_bike_z2(mins, long=False):
              fuel="40–60 g carbs/h" if long else None)
 
 
+def bodyweight(mins):
+    det = ("No gym needed (hotel room or beach): tibialis raises against a wall 3×20, single-leg calf raises 3×15/leg (slow down), "
+           "bent-knee calf raises 3×15/leg (soleus), pogo hops 3×20, bodyweight split squats 3×12/leg, single-leg glute bridge 3×12/leg, "
+           "side plank 3×45s/side, dead bug 3×10/side. Keeps the tibia and core work going. Skip it on big surf days.")
+    return S("Strength", "Bodyweight strength (optional)", mins, det, "Controlled reps · RPE 6", "6", 0, None)
+
+
 def _add(w, d, sess):
     sess.update(wk=w, day=d, phase=WEEKS[w]["phase"], date=WEEKS[w]["start"] + dt.timedelta(days=DAYS.index(d)))
     SESSIONS.append(sess)
@@ -885,19 +892,20 @@ def indonesia():
     # weeks 14 and 15: travel weeks
     for w in (14, 15):
         WEEKS[w]["kind"] = "travel"
-        WEEKS[w]["focus"] = ("INDONESIA surf trip (8–26 Jan). " + SURF + "Gym: bike Tue/Thu/Sat by HR, runs as planned "
-                             "(early or treadmill — heat), strength Tue/Thu. Tests move to after the trip.")
-        _rm(w, "Tue", lambda x: x["sport"] == "Bike"); _add(w, "Tue", gym_bike_int(60))
-        _rm(w, "Wed")
-        _rm(w, "Thu", lambda x: x["sport"] == "Bike"); _add(w, "Thu", gym_bike_z2(60))
-        _rm(w, "Fri")
-        _rm(w, "Sat", lambda x: x["sport"] == "Bike"); _add(w, "Sat", gym_bike_z2(90, long=True))
+        # Andrew, 12 Dec 2026: no pool and no bike on the trip, assume running only. A gym bike, if he finds one,
+        # is a bonus (45–60' Z2 by HR), not planned.
+        WEEKS[w]["focus"] = ("INDONESIA surf trip (8–26 Jan). Running only: no pool, no bike. " + SURF +
+                             "Runs as planned, early or on a treadmill (heat). Optional bodyweight strength Tue/Thu. "
+                             "If a gym has a bike: 45–60' Z2 by HR is a bonus. Tests move to after the trip.")
+        _rm(w, "Wed"); _rm(w, "Fri")
         _rm(w, "Sun", lambda x: x["sport"] == "Swim")
+        SESSIONS[:] = [x for x in SESSIONS if not (x["wk"] == w and x["sport"] in ("Bike", "Strength"))]
         for x in SESSIONS:
-            if x["wk"] == w and x["sport"] in ("Run", "Strength"):
+            if x["wk"] == w and x["sport"] == "Run":
+                if x["title"] == "Brick run":
+                    x.update(run_easy(x["dur"])); x["title"] = "Easy run"  # no bike to brick off
                 trip_note(x)
-                if x["sport"] == "Strength":
-                    x["details"] += " Surfing is heavy pulling: drop pull-ups and lateral raises this week; keep legs, core and tibia work."
+        _add(w, "Tue", bodyweight(25)); _add(w, "Thu", bodyweight(25))
     WEEKS[14]["focus"] += (" CHECKPOINT (runs continue on the trip): tibia symptom-free on all runs since wk 8? If yes → London stays on "
                            "& run intensity unlocks from wk 17. If not → see a sports doctor.")
     # week 16: home Tue 26 Jan; re-entry week
@@ -913,9 +921,10 @@ def indonesia():
     _rm(16, "Thu", lambda x: x["sport"] == "Strength")
     for x in _day(16, "Sat"):
         if x["title"] == "Long ride":
-            x.update(bike_long(180, 16, "build")); x["title"] = "Long ride"
-    # week 17: FTP test replaces the Tuesday intervals; long ride capped so the return is <= +10%
-    for x in _day(17, "Tue"):
+            x.update(bike_long(150, 16, "build")); x["title"] = "Long ride"
+            x["details"] = "First long ride after 2½ weeks off the bike: steady Z2, no IM blocks. " + x["details"]
+    # FTP test in week 18 (recovery week, fresh legs, two weeks back on the bike) instead of week 17
+    for x in _day(18, "Tue"):
         if x["sport"] == "Bike":
             x.update(bike_test())
     for x in _day(17, "Sat"):
@@ -923,7 +932,7 @@ def indonesia():
             x.update(bike_long(240, 17, "build")); x["title"] = "Long ride"
         if x["title"] == "Brick run":
             x.update(run_brick(15, "build"))
-    WEEKS[17]["focus"] = "FTP ramp test Tue (moved from wk 14). " + WEEKS[17]["focus"]
+    WEEKS[18]["focus"] = "FTP ramp test Tue (moved from wk 14) + CSS test Wed. " + WEEKS[18]["focus"]
     SESSIONS = [x for x in SESSIONS if x["sport"] != "Rest"]
     for w in (13, 14, 15, 16, 17):
         for d in DAYS:
