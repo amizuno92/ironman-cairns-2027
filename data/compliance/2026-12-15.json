@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-15",
+  "weekday": "Tue",
+  "plan_week": 10,
+  "phase": "Base 2",
+  "week_kind": "load",
+  "sessions": [
+    {
+      "activity_id": "i222741449",
+      "name": "Zwift - W9 Tue - Intervals — Sweet spot",
+      "actual_date": "2026-12-15",
+      "planned_date": "2026-12-15",
+      "moved": false,
+      "kind": "bike_intervals",
+      "planned_min": 75,
+      "actual_min": 37.8,
+      "duration_ratio": 0.5,
+      "avg_hr": 124,
+      "max_hr": 142,
+      "load": 32,
+      "rpe": null,
+      "feel": null,
+      "notes": null,
+      "avg_w": 174,
+      "np_w": 184,
+      "if": 0.71,
+      "decoupling_pct": 11.7,
+      "zone_secs": {
+        "Z1": 625,
+        "Z2": 401,
+        "Z3": 1243,
+        "Z4": 0,
+        "Z5": 0,
+        "Z6": 0,
+        "Z7": 0,
+        "SS": 206
+      },
+      "reps": {
+        "planned_reps": 2,
+        "planned_rep_min": 20,
+        "done_reps": 2,
+        "band_w": [
+          228,
+          241
+        ],
+        "reps": [
+          {
+            "secs": 896,
+            "watts": 205,
+            "hr": 132
+          },
+          {
+            "secs": 338,
+            "watts": 200,
+            "hr": 133
+          }
+        ],
+        "avg_rep_w": 202.5
+      },
+      "flags": [
+        {
+          "level": "info",
+          "code": "short",
+          "msg": "38' vs 75' planned"
+        },
+        {
+          "level": "info",
+          "code": "reps_under",
+          "msg": "reps averaged 202.5W, below 228–241W"
+        }
+      ],
+      "planned_id": "w10-tue-bike-1",
+      "planned_title": "Intervals — Sweet spot",
+      "sport": "Bike"
+    }
+  ],
+  "missed_so_far_this_week": [
+    {
+      "id": "w10-tue-strength-1",
+      "date": "2026-12-15",
+      "sport": "Strength",
+      "title": "Strength A — base",
+      "duration_min": 45
+    }
+  ],
+  "still_to_do_this_week": [
+    {
+      "id": "w10-thu-bike-1",
+      "date": "2026-12-17",
+      "sport": "Bike",
+      "title": "Endurance ride",
+      "duration_min": 65
+    },
+    {
+      "id": "w10-thu-strength-1",
+      "date": "2026-12-17",
+      "sport": "Strength",
+      "title": "Strength B — base",
+      "duration_min": 40
+    },
+    {
+      "id": "w10-fri-swim-1",
+      "date": "2026-12-18",
+      "sport": "Swim",
+      "title": "Long aerobic swim",
+      "duration_min": 60
+    },
+    {
+      "id": "w10-fri-run-1",
+      "date": "2026-12-18",
+      "sport": "Run",
+      "title": "Easy run",
+      "duration_min": 30
+    },
+    {
+      "id": "w10-sat-bike-1",
+      "date": "2026-12-19",
+      "sport": "Bike",
+      "title": "Long ride",
+      "duration_min": 200
+    },
+    {
+      "id": "w10-sat-run-1",
+      "date": "2026-12-19",
+      "sport": "Run",
+      "title": "Brick run",
+      "duration_min": 10
+    },
+    {
+      "id": "w10-sun-swim-1",
+      "date": "2026-12-20",
+      "sport": "Swim",
+      "title": "Aerobic endurance",
+      "duration_min": 60
+    },
+    {
+      "id": "w10-sun-run-1",
+      "date": "2026-12-20",
+      "sport": "Run",
+      "title": "Long run",
+      "duration_min": 44
+    }
+  ],
+  "week_to_date": {
+    "actual_hours": 1.98,
+    "planned_hours_to_date": 2.0,
+    "planned_hours_week": 11.98,
+    "by_sport_actual_h": {
+      "Run": 0.5,
+      "Swim": 0.85,
+      "Bike": 0.63
+    },
+    "by_sport_planned_h": {
+      "Bike": 5.67,
+      "Strength": 1.42,
+      "Swim": 3.0,
+      "Run": 1.9
+    },
+    "run_km": 5.18,
+    "prev_week_run_km": 21.04,
+    "swims": 1
+  },
+  "wellness": {
+    "resting_hr_baseline": 54,
+    "resting_hr_recent": [
+      null,
+      null
+    ],
+    "hrv_baseline": 29.0,
+    "hrv_recent": [
+      null,
+      null
+    ],
+    "ctl": 60.2,
+    "atl": 75.8,
+    "tsb": -15.7
+  },
+  "flags": [
+    {
+      "level": "info",
+      "code": "short",
+      "msg": "38' vs 75' planned"
+    },
+    {
+      "level": "info",
+      "code": "reps_under",
+      "msg": "reps averaged 202.5W, below 228–241W"
+    }
+  ]
+}
