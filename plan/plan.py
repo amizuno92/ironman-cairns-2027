@@ -827,6 +827,23 @@ for _w in WEEKS:
                                              date=WEEKS[_w]["start"] + dt.timedelta(days=DAYS.index(_d)))
             SESSIONS.append(_r)
 
+# ---------------- no bike intervals until the trip (Andrew, 15 Dec 2026) ----------------
+# Four Tuesday quality sessions in a row were cut short on tired legs (24 Nov – 15 Dec). Weeks 10–13: the
+# Tuesday bike intervals become Z2 rides of the same length. Quality returns in week 17 after the trip.
+def z2_until_trip():
+    for x in SESSIONS:
+        if x["wk"] in (10, 11, 12, 13) and x["sport"] == "Bike" and x["title"].startswith("Intervals"):
+            z = bike_z2(x["dur"])
+            for k in ("title", "details", "target", "rpe", "high", "fuel"):
+                if k in z:
+                    x[k] = z[k]
+            if "dist" in z:
+                x["dist"] = z["dist"]
+    for w in (10, 11, 12, 13):
+        f = WEEKS[w]["focus"].replace("Sweet spot 2×20'. ", "").replace(" Threshold work begins on the bike.", "")
+        WEEKS[w]["focus"] = f + " No bike intervals until the trip: Tuesday is a Z2 ride."
+
+
 # ---------------- Indonesia surf trip, Fri 8 – Tue 26 Jan 2027 (athlete, 23 Nov 2026) ----------------
 # Surfing 2–4 h a day, gym with strength, treadmill and stationary bike; no swimming apart from surfing;
 # gym-bike watts unknown, so bike sessions run on HR/RPE. Training allowed on the morning of 8 Jan.
@@ -950,6 +967,7 @@ def indonesia():
 
 
 indonesia()
+z2_until_trip()
 
 # ---------------- sub-11 bike targets (from Build 1, wk 15) ----------------
 def sub11_bike():

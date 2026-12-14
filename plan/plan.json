@@ -84,7 +84,7 @@
       "start": "2026-12-14",
       "phase": "Base 2",
       "kind": "load",
-      "focus": "Load week (was recovery). Sweet spot 2×20'. Watch resting HR/HRV: 7 hard weeks run into the trip.",
+      "focus": "Load week (was recovery). Watch resting HR/HRV: 7 hard weeks run into the trip. No bike intervals until the trip: Tuesday is a Z2 ride.",
       "planned_hours": 11.98
     },
     {
@@ -92,7 +92,7 @@
       "start": "2026-12-21",
       "phase": "Base 3",
       "kind": "load",
-      "focus": "Christmas week — Fri is optional/easy. Threshold work begins on the bike. Bumped (Andrew has time): long ride 3h45.",
+      "focus": "Christmas week — Fri is optional/easy. Bumped (Andrew has time): long ride 3h45. No bike intervals until the trip: Tuesday is a Z2 ride.",
       "planned_hours": 12.55
     },
     {
@@ -100,7 +100,7 @@
       "start": "2026-12-28",
       "phase": "Base 3",
       "kind": "load",
-      "focus": "Strides added. Long ride 3h55 (bumped with week 11).",
+      "focus": "Strides added. Long ride 3h55 (bumped with week 11). No bike intervals until the trip: Tuesday is a Z2 ride.",
       "planned_hours": 13.07
     },
     {
@@ -108,7 +108,7 @@
       "start": "2027-01-04",
       "phase": "Base 3",
       "kind": "load_short",
-      "focus": "Load week, cut short by the trip: long ride Thu, long run Fri morning, fly Fri afternoon. Sat surf, Sun easy run in Indonesia.",
+      "focus": "Load week, cut short by the trip: long ride Thu, long run Fri morning, fly Fri afternoon. Sat surf, Sun easy run in Indonesia. No bike intervals until the trip: Tuesday is a Z2 ride.",
       "planned_hours": 10.25
     },
     {
@@ -1877,15 +1877,15 @@
       "day": "Tue",
       "phase": "Base 2",
       "sport": "Bike",
-      "title": "Intervals — Sweet spot",
+      "title": "Endurance ride",
       "when": "AM",
       "duration_min": 75,
       "distance_km": 38.0,
-      "details": "Zwift structured. WU 15' Z1→Z2 incl. 3×30s @ 100+rpm. MS 2×20' @ 228–241W (88–93% FTP) /5' easy. Remaining time Z2 (161–181W). CD 5–10' easy. Cadence 85–100 on efforts.",
-      "target": "Sweet spot: 228–241W (88–93% FTP) · easy between Z1 <142W (<55%) · HR <130 · RPE 1–2",
-      "rpe": "6–7",
+      "details": "Outdoors (Zwift if weather is bad). Ride by HR 130–143. 10' WU 130→161W, 60' steady @ 161–186W, cadence 85–95, 5' easy.",
+      "target": "Z2 161–186W (62–72%) · HR 130–143 · RPE 3–4",
+      "rpe": "3–4",
       "fuel": "40–60 g carbs/h + electrolytes",
-      "high_min": 40
+      "high_min": 0
     },
     {
       "id": "w10-tue-strength-1",
@@ -2081,15 +2081,15 @@
       "day": "Tue",
       "phase": "Base 3",
       "sport": "Bike",
-      "title": "Intervals — Z4 threshold",
+      "title": "Endurance ride",
       "when": "AM",
       "duration_min": 75,
       "distance_km": 38.0,
-      "details": "Zwift structured. WU 15' Z1→Z2 incl. 3×30s @ 100+rpm. MS 4×8' @ 251–267W (97–103% FTP) /4' easy. Remaining time Z2 (161–181W). CD 5–10' easy. Cadence 85–100 on efforts.",
-      "target": "Z4 threshold: 251–267W (97–103% FTP) · easy between Z1 <142W (<55%) · HR <130 · RPE 1–2",
-      "rpe": "7–8",
+      "details": "Outdoors (Zwift if weather is bad). Ride by HR 130–143. 10' WU 130→161W, 60' steady @ 161–186W, cadence 85–95, 5' easy.",
+      "target": "Z2 161–186W (62–72%) · HR 130–143 · RPE 3–4",
+      "rpe": "3–4",
       "fuel": "40–60 g carbs/h + electrolytes",
-      "high_min": 32
+      "high_min": 0
     },
     {
       "id": "w11-tue-strength-1",
@@ -2285,15 +2285,15 @@
       "day": "Tue",
       "phase": "Base 3",
       "sport": "Bike",
-      "title": "Intervals — Z4 threshold",
+      "title": "Endurance ride",
       "when": "AM",
       "duration_min": 75,
       "distance_km": 38.0,
-      "details": "Zwift structured. WU 15' Z1→Z2 incl. 3×30s @ 100+rpm. MS 3×12' @ 246–262W (95–101% FTP) /5' easy. Remaining time Z2 (161–181W). CD 5–10' easy. Cadence 85–100 on efforts.",
-      "target": "Z4 threshold: 246–262W (95–101% FTP) · easy between Z1 <142W (<55%) · HR <130 · RPE 1–2",
-      "rpe": "7–8",
+      "details": "Outdoors (Zwift if weather is bad). Ride by HR 130–143. 10' WU 130→161W, 60' steady @ 161–186W, cadence 85–95, 5' easy.",
+      "target": "Z2 161–186W (62–72%) · HR 130–143 · RPE 3–4",
+      "rpe": "3–4",
       "fuel": "40–60 g carbs/h + electrolytes",
-      "high_min": 36
+      "high_min": 0
     },
     {
       "id": "w12-tue-strength-1",
@@ -2489,15 +2489,15 @@
       "day": "Tue",
       "phase": "Base 3",
       "sport": "Bike",
-      "title": "Intervals — Z4 threshold",
+      "title": "Endurance ride",
       "when": "AM",
       "duration_min": 75,
       "distance_km": 38.0,
-      "details": "Zwift structured. WU 15' Z1→Z2 incl. 3×30s @ 100+rpm. MS 4×10' @ 246–262W (95–101% FTP) /4' easy. Remaining time Z2 (161–181W). CD 5–10' easy. Cadence 85–100 on efforts.",
-      "target": "Z4 threshold: 246–262W (95–101% FTP) · easy between Z1 <142W (<55%) · HR <130 · RPE 1–2",
-      "rpe": "7–8",
+      "details": "Outdoors (Zwift if weather is bad). Ride by HR 130–143. 10' WU 130→161W, 60' steady @ 161–186W, cadence 85–95, 5' easy.",
+      "target": "Z2 161–186W (62–72%) · HR 130–143 · RPE 3–4",
+      "rpe": "3–4",
       "fuel": "40–60 g carbs/h + electrolytes",
-      "high_min": 40
+      "high_min": 0
     },
     {
       "id": "w13-tue-run-1",
