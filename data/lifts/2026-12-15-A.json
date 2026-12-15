@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-15",
+  "label": "Strength A",
+  "week": 10,
+  "source": "Lift Log artifact",
+  "notes": "All targets except pull-ups (+20), curls (17.5) and side plank (60 s); exact numbers not reported. Those hold next week.",
+  "exercises": [
+    {
+      "name": "Back Squat",
+      "sets": [
+        {
+          "load": 95,
+          "reps": 6
+        },
+        {
+          "load": 95,
+          "reps": 6
+        },
+        {
+          "load": 95,
+          "reps": 6
+        },
+        {
+          "load": 95,
+          "reps": 6
+        }
+      ],
+      "unit": "kg"
+    },
+    {
+      "name": "Bulgarian Split Squat",
+      "sets": [
+        {
+          "load": 27.5,
+          "reps": 8
+        },
+        {
+          "load": 27.5,
+          "reps": 8
+        },
+        {
+          "load": 27.5,
+          "reps": 8
+        }
+      ],
+      "unit": "kg"
+    },
+    {
+      "name": "Romanian Deadlift",
+      "sets": [
+        {
+          "load": 100,
+          "reps": 6
+        },
+        {
+          "load": 100,
+          "reps": 6
+        },
+        {
+          "load": 100,
+          "reps": 6
+        }
+      ],
+      "unit": "kg"
+    },
+    {
+      "name": "Leg press calf raise",
+      "sets": [
+        {
+          "load": 80,
+          "reps": 12
+        },
+        {
+          "load": 80,
+          "reps": 12
+        },
+        {
+          "load": 80,
+          "reps": 12
+        }
+      ],
+      "unit": "kg"
+    },
+    {
+      "name": "Seated Soleus Raise",
+      "sets": [
+        {
+          "load": 75,
+          "reps": 12
+        },
+        {
+          "load": 75,
+          "reps": 12
+        },
+        {
+          "load": 75,
+          "reps": 12
+        }
+      ],
+      "unit": "kg"
+    },
+    {
+      "name": "Tibialis Raise",
+      "sets": [
+        {
+          "load": 0,
+          "reps": 15
+        },
+        {
+          "load": 0,
+          "reps": 15
+        },
+        {
+          "load": 0,
+          "reps": 15
+        }
+      ],
+      "unit": "bw"
+    },
+    {
+      "name": "Pogo Hops",
+      "sets": [
+        {
+          "load": 0,
+          "reps": 20
+        },
+        {
+          "load": 0,
+          "reps": 20
+        },
+        {
+          "load": 0,
+          "reps": 20
+        }
+      ],
+      "unit": "bw"
+    }
+  ]
+}
