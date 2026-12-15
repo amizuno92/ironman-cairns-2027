@@ -1,0 +1,24 @@
+{
+  "id": "i222745670",
+  "icu_intervals": [
+    {
+      "start_index": 0,
+      "distance": 4863.49,
+      "moving_time": 616,
+      "elapsed_time": 616,
+      "average_watts": 119,
+      "intensity": 45,
+      "weighted_average_watts": 132,
+      "decoupling": -39.74922,
+      "zone": 1,
+      "average_speed": 7.8952765,
+      "average_heartrate": 115,
+      "max_heartrate": 130,
+      "average_cadence": 73.68669,
+      "type": "RECOVERY",
+      "end_index": 616,
+      "group_id": null,
+      "label": null
+    }
+  ]
+}

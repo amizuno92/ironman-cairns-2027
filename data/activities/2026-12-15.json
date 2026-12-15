@@ -92,10 +92,107 @@
     "total_elevation_gain": 33.0,
     "carbs_used": 90,
     "calories": 376,
-    "icu_ctl": 60.154232,
-    "icu_atl": 75.82827,
+    "icu_ctl": 60.248344,
+    "icu_atl": 76.360756,
     "icu_weight": 80.0,
     "icu_lap_count": 10,
+    "polarization_index": 0.0,
+    "lthr": 161,
+    "athlete_max_hr": 175
+  },
+  {
+    "id": "i222745670",
+    "name": "Zwift - Z2 Cadence Changes",
+    "type": "VirtualRide",
+    "start_date_local": "2026-12-15T05:41:40",
+    "start_date": "2026-12-14T19:41:40Z",
+    "moving_time": 615,
+    "elapsed_time": 615,
+    "distance": 4864.06,
+    "icu_average_watts": 120,
+    "icu_weighted_avg_watts": 132,
+    "icu_intensity": 50.965252,
+    "icu_ftp": 259,
+    "icu_training_load": 4,
+    "average_heartrate": 115,
+    "max_heartrate": 130,
+    "average_cadence": 76.544685,
+    "average_speed": 7.896,
+    "pace": 7.909041,
+    "decoupling": -35.879738,
+    "icu_efficiency_factor": 1.1478261,
+    "icu_variability_index": 1.1,
+    "icu_zone_times": [
+      {
+        "id": "Z1",
+        "secs": 412
+      },
+      {
+        "id": "Z2",
+        "secs": 204
+      },
+      {
+        "id": "Z3",
+        "secs": 0
+      },
+      {
+        "id": "Z4",
+        "secs": 0
+      },
+      {
+        "id": "Z5",
+        "secs": 0
+      },
+      {
+        "id": "Z6",
+        "secs": 0
+      },
+      {
+        "id": "Z7",
+        "secs": 0
+      },
+      {
+        "id": "SS",
+        "secs": 0
+      }
+    ],
+    "icu_hr_zone_times": [
+      610,
+      6,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "icu_hr_zones": [
+      129,
+      144,
+      149,
+      160,
+      165,
+      170,
+      175
+    ],
+    "icu_power_zones": [
+      55,
+      75,
+      90,
+      105,
+      120,
+      150,
+      999
+    ],
+    "device_name": "ZWIFT",
+    "trainer": true,
+    "source": "ZWIFT",
+    "total_elevation_gain": 12.0,
+    "carbs_used": 39,
+    "calories": 70,
+    "icu_ctl": 60.248344,
+    "icu_atl": 76.360756,
+    "icu_weight": 80.0,
+    "icu_lap_count": 2,
     "polarization_index": 0.0,
     "lthr": 161,
     "athlete_max_hr": 175
