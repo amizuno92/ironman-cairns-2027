@@ -93,7 +93,7 @@
     "carbs_used": 90,
     "calories": 376,
     "icu_ctl": 60.248344,
-    "icu_atl": 76.360756,
+    "icu_atl": 78.62383,
     "icu_weight": 80.0,
     "icu_lap_count": 10,
     "polarization_index": 0.0,
@@ -190,11 +190,55 @@
     "carbs_used": 39,
     "calories": 70,
     "icu_ctl": 60.248344,
-    "icu_atl": 76.360756,
+    "icu_atl": 78.62383,
     "icu_weight": 80.0,
     "icu_lap_count": 2,
     "polarization_index": 0.0,
     "lthr": 161,
     "athlete_max_hr": 175
+  },
+  {
+    "id": "i222997277",
+    "name": "Strength Training",
+    "type": "WeightTraining",
+    "start_date_local": "2026-12-15T17:14:57",
+    "start_date": "2026-12-15T07:14:57Z",
+    "moving_time": 4934,
+    "elapsed_time": 4934,
+    "icu_intensity": 35.2225,
+    "icu_training_load": 17,
+    "average_heartrate": 91,
+    "max_heartrate": 130,
+    "icu_hr_zone_times": [
+      4935,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "icu_hr_zones": [
+      140,
+      149,
+      157,
+      166,
+      171,
+      176,
+      184
+    ],
+    "interval_summary": [
+      "1x 1h22m 90bpm"
+    ],
+    "device_name": "Watch6,18",
+    "source": "OAUTH_CLIENT",
+    "calories": 378,
+    "icu_ctl": 60.248344,
+    "icu_atl": 78.62383,
+    "icu_weight": 80.0,
+    "icu_lap_count": 1,
+    "polarization_index": 0.0,
+    "lthr": 167,
+    "athlete_max_hr": 184
   }
 ]
