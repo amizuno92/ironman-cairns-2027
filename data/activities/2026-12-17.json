@@ -1,0 +1,98 @@
+[
+  {
+    "id": "i223710164",
+    "name": "Gold Coast Road Cycling",
+    "type": "Ride",
+    "start_date_local": "2026-12-17T04:22:56",
+    "start_date": "2026-12-16T18:22:56Z",
+    "moving_time": 4922,
+    "elapsed_time": 5785,
+    "distance": 41429.53,
+    "icu_average_watts": 165,
+    "icu_weighted_avg_watts": 176,
+    "icu_intensity": 72.72727,
+    "icu_ftp": 242,
+    "icu_training_load": 72,
+    "average_heartrate": 126,
+    "max_heartrate": 145,
+    "average_cadence": 84.51351,
+    "average_speed": 8.427,
+    "pace": 8.417214,
+    "decoupling": -0.5784267,
+    "icu_efficiency_factor": 1.3968254,
+    "icu_variability_index": 1.0666667,
+    "icu_zone_times": [
+      {
+        "id": "Z1",
+        "secs": 1132
+      },
+      {
+        "id": "Z2",
+        "secs": 1548
+      },
+      {
+        "id": "Z3",
+        "secs": 1363
+      },
+      {
+        "id": "Z4",
+        "secs": 526
+      },
+      {
+        "id": "Z5",
+        "secs": 198
+      },
+      {
+        "id": "Z6",
+        "secs": 113
+      },
+      {
+        "id": "Z7",
+        "secs": 42
+      },
+      {
+        "id": "SS",
+        "secs": 784
+      }
+    ],
+    "icu_hr_zone_times": [
+      3493,
+      1414,
+      15,
+      0,
+      0,
+      0,
+      0
+    ],
+    "icu_hr_zones": [
+      129,
+      144,
+      149,
+      160,
+      165,
+      170,
+      175
+    ],
+    "icu_power_zones": [
+      55,
+      75,
+      90,
+      105,
+      120,
+      150,
+      999
+    ],
+    "device_name": "Garmin Edge 840",
+    "source": "GARMIN_CONNECT",
+    "total_elevation_gain": 74.0,
+    "carbs_used": 172,
+    "calories": 939,
+    "icu_ctl": 60.72591,
+    "icu_atl": 76.63146,
+    "icu_weight": 80.0,
+    "icu_lap_count": 1,
+    "polarization_index": 1.01,
+    "lthr": 161,
+    "athlete_max_hr": 175
+  }
+]
