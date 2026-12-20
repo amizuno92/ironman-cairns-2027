@@ -5,7 +5,7 @@
   "kind": "load",
   "focus": "Load week (was recovery). Sweet spot 2×20'. Watch resting HR/HRV: 7 hard weeks run into the trip.",
   "planned_hours": 11.98,
-  "actual_hours": 0.5,
+  "actual_hours": 12.22,
   "planned_by_sport_h": {
     "Bike": 5.66,
     "Strength": 1.42,
@@ -13,50 +13,133 @@
     "Run": 1.9
   },
   "actual_by_sport_h": {
-    "Run": 0.5
+    "Run": 1.9,
+    "Swim": 2.52,
+    "Bike": 5.46,
+    "Strength": 2.34
   },
-  "compliance_pct": 4.0,
+  "compliance_pct": 102.0,
   "sessions_planned": 12,
-  "sessions_done": 1,
-  "missed": [],
+  "sessions_done": 13,
+  "missed": [
+    {
+      "id": "w10-sun-swim-1",
+      "date": "2026-12-20",
+      "sport": "Swim",
+      "title": "Aerobic endurance",
+      "duration_min": 60
+    },
+    {
+      "id": "w10-sun-run-1",
+      "date": "2026-12-20",
+      "sport": "Run",
+      "title": "Long run",
+      "duration_min": 44
+    }
+  ],
   "intensity": {
-    "endurance_hours": 0.5,
-    "z4plus_min": 1,
-    "z4plus_pct": 2.1,
-    "bike_power_zone_min": {},
+    "endurance_hours": 9.89,
+    "z4plus_min": 105,
+    "z4plus_pct": 17.7,
+    "bike_power_zone_min": {
+      "Z1": 82,
+      "Z2": 101,
+      "Z3": 91,
+      "Z4": 29,
+      "Z5": 11,
+      "Z6": 9,
+      "Z7": 4
+    },
     "hr_zone_min": [
-      26,
-      0,
-      0,
-      0,
-      0,
+      358,
+      87,
+      38,
+      45,
+      6,
       0,
       0
     ]
   },
-  "load": 20,
-  "run_km": 5.18,
+  "load": 573,
+  "run_km": 20.17,
   "prev_week_run_km": 21.04,
-  "run_km_change_pct": -75.4,
-  "swims": 0,
+  "run_km_change_pct": -4.1,
+  "swims": 3,
   "fitness": {
     "resting_hr_baseline": 53.5,
     "resting_hr_recent": [
       null,
-      54
+      59
     ],
-    "hrv_baseline": 29.0,
+    "hrv_baseline": 30.0,
     "hrv_recent": [
       null,
-      26.0
+      39.0
     ],
-    "ctl": 59.5,
-    "atl": 74.8,
-    "tsb": -15.4
+    "ctl": 64.6,
+    "atl": 90.5,
+    "tsb": -25.9
   },
-  "lift_sessions": [],
+  "lift_sessions": [
+    "2026-12-15-A.json"
+  ],
   "tests": [],
-  "flags": [],
+  "flags": [
+    {
+      "level": "info",
+      "code": "short",
+      "msg": "38' vs 75' planned",
+      "date": "2026-12-15"
+    },
+    {
+      "level": "info",
+      "code": "reps_under",
+      "msg": "reps averaged 202.5W, below 228–241W",
+      "date": "2026-12-15"
+    },
+    {
+      "level": "info",
+      "code": "short",
+      "msg": "10' vs 65' planned",
+      "date": "2026-12-15"
+    },
+    {
+      "level": "warn",
+      "code": "too_long",
+      "msg": "1h22 vs 45' planned (83% over)",
+      "date": "2026-12-15"
+    },
+    {
+      "level": "warn",
+      "code": "too_long",
+      "msg": "1h22 vs 65' planned (26% over)",
+      "date": "2026-12-17"
+    },
+    {
+      "level": "info",
+      "code": "z4plus",
+      "msg": "15' at Z4+ in an easy ride",
+      "date": "2026-12-17"
+    },
+    {
+      "level": "warn",
+      "code": "too_long",
+      "msg": "58' vs 40' planned (46% over)",
+      "date": "2026-12-17"
+    },
+    {
+      "level": "warn",
+      "code": "too_long",
+      "msg": "44' vs 30' planned (47% over)",
+      "date": "2026-12-18"
+    },
+    {
+      "level": "info",
+      "code": "no_hr",
+      "msg": "no heart-rate data (strap not paired?)",
+      "date": "2026-12-19"
+    }
+  ],
   "next_week": {
     "week": 11,
     "start": "2026-12-21",
