@@ -4,7 +4,31 @@
   "plan_week": 11,
   "phase": "Base 3",
   "week_kind": "load",
-  "sessions": [],
+  "sessions": [
+    {
+      "activity_id": "i225518145",
+      "name": "Run",
+      "actual_date": "2026-12-21",
+      "planned_date": "2026-12-23",
+      "moved": true,
+      "kind": "run_easy",
+      "planned_min": 30,
+      "actual_min": 33.8,
+      "duration_ratio": 1.12,
+      "avg_hr": 121,
+      "max_hr": 160,
+      "load": 17,
+      "rpe": 3,
+      "feel": null,
+      "notes": null,
+      "distance_km": 5.82,
+      "pace_s_per_km": 348.0,
+      "flags": [],
+      "planned_id": "w11-wed-run-1",
+      "planned_title": "Easy run + strides",
+      "sport": "Run"
+    }
+  ],
   "missed_so_far_this_week": [],
   "still_to_do_this_week": [
     {
@@ -27,13 +51,6 @@
       "sport": "Swim",
       "title": "CSS / threshold",
       "duration_min": 65
-    },
-    {
-      "id": "w11-wed-run-1",
-      "date": "2026-12-23",
-      "sport": "Run",
-      "title": "Easy run + strides",
-      "duration_min": 30
     },
     {
       "id": "w11-thu-bike-1",
@@ -93,34 +110,36 @@
     }
   ],
   "week_to_date": {
-    "actual_hours": 0.0,
+    "actual_hours": 0.56,
     "planned_hours_to_date": 0.0,
     "planned_hours_week": 12.55,
-    "by_sport_actual_h": {},
+    "by_sport_actual_h": {
+      "Run": 0.56
+    },
     "by_sport_planned_h": {
       "Bike": 6.33,
       "Strength": 1.42,
       "Swim": 2.83,
       "Run": 1.97
     },
-    "run_km": 0.0,
+    "run_km": 5.82,
     "prev_week_run_km": 20.17,
     "swims": 0
   },
   "wellness": {
-    "resting_hr_baseline": 53,
+    "resting_hr_baseline": 53.0,
     "resting_hr_recent": [
       null,
-      null
+      53
     ],
     "hrv_baseline": 30.0,
     "hrv_recent": [
       null,
-      null
+      31.0
     ],
-    "ctl": 63.1,
-    "atl": 78.5,
-    "tsb": -15.4
+    "ctl": 64.8,
+    "atl": 88.5,
+    "tsb": -23.6
   },
   "flags": []
 }
