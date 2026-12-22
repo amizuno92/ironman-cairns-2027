@@ -1,0 +1,50 @@
+[
+  {
+    "id": "i226109321",
+    "name": "Surfing",
+    "type": "Surfing",
+    "start_date_local": "2026-12-22T05:12:50",
+    "start_date": "2026-12-21T19:12:50Z",
+    "moving_time": 2081,
+    "elapsed_time": 2091,
+    "distance": 933.67,
+    "icu_intensity": 54.11312,
+    "icu_training_load": 17,
+    "average_heartrate": 115,
+    "max_heartrate": 137,
+    "average_speed": 2.211,
+    "pace": 0.4486641,
+    "icu_hr_zone_times": [
+      1638,
+      427,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "icu_hr_zones": [
+      129,
+      144,
+      149,
+      160,
+      165,
+      170,
+      175
+    ],
+    "interval_summary": [
+      "1x 34m52s 115bpm"
+    ],
+    "device_name": "Watch6,18",
+    "source": "OAUTH_CLIENT",
+    "total_elevation_gain": 174.0,
+    "calories": 352,
+    "icu_ctl": 63.71464,
+    "icu_atl": 78.94336,
+    "icu_weight": 80.0,
+    "icu_lap_count": 1,
+    "polarization_index": 0.0,
+    "lthr": 161,
+    "athlete_max_hr": 175
+  }
+]
