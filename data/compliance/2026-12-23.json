@@ -4,7 +4,81 @@
   "plan_week": 11,
   "phase": "Base 3",
   "week_kind": "load",
-  "sessions": [],
+  "sessions": [
+    {
+      "activity_id": "i226650259",
+      "name": "Gold Coast Road Cycling",
+      "actual_date": "2026-12-23",
+      "planned_date": "2026-12-24",
+      "moved": true,
+      "kind": "bike_endurance",
+      "planned_min": 80,
+      "actual_min": 86.2,
+      "duration_ratio": 1.08,
+      "avg_hr": 132,
+      "max_hr": 149,
+      "load": 86,
+      "rpe": null,
+      "feel": null,
+      "notes": null,
+      "avg_w": 169,
+      "np_w": 187,
+      "if": 0.77,
+      "decoupling_pct": 7.3,
+      "zone_secs": {
+        "Z1": 1262,
+        "Z2": 1573,
+        "Z3": 1128,
+        "Z4": 656,
+        "Z5": 297,
+        "Z6": 172,
+        "Z7": 86,
+        "SS": 819
+      },
+      "flags": [
+        {
+          "level": "info",
+          "code": "z4plus",
+          "msg": "20' at Z4+ in an easy ride"
+        },
+        {
+          "level": "info",
+          "code": "decoupling",
+          "msg": "HR/power decoupling 7.3% (aerobic durability limit)"
+        }
+      ],
+      "planned_id": "w11-thu-bike-1",
+      "planned_title": "Endurance ride",
+      "sport": "Bike"
+    },
+    {
+      "activity_id": "i226667933",
+      "name": "Strength Training",
+      "actual_date": "2026-12-23",
+      "planned_date": "2026-12-22",
+      "moved": true,
+      "kind": "strength",
+      "planned_min": 45,
+      "actual_min": 65.6,
+      "duration_ratio": 1.46,
+      "avg_hr": 96,
+      "max_hr": 138,
+      "load": 16,
+      "rpe": null,
+      "feel": null,
+      "notes": null,
+      "flags": [
+        {
+          "level": "warn",
+          "code": "too_long",
+          "msg": "1h06 vs 45' planned (46% over)"
+        }
+      ],
+      "planned_id": "w11-tue-strength-1",
+      "planned_title": "Strength A — base",
+      "sport": "Strength"
+    }
+  ],
   "missed_so_far_this_week": [
     {
       "id": "w11-tue-bike-1",
@@ -12,13 +86,6 @@
       "sport": "Bike",
       "title": "Intervals — Z4 threshold",
       "duration_min": 75
-    },
-    {
-      "id": "w11-tue-strength-1",
-      "date": "2026-12-22",
-      "sport": "Strength",
-      "title": "Strength A — base",
-      "duration_min": 45
     },
     {
       "id": "w11-wed-swim-1",
@@ -29,13 +96,6 @@
     }
   ],
   "still_to_do_this_week": [
-    {
-      "id": "w11-thu-bike-1",
-      "date": "2026-12-24",
-      "sport": "Bike",
-      "title": "Endurance ride",
-      "duration_min": 80
-    },
     {
       "id": "w11-thu-strength-1",
       "date": "2026-12-24",
@@ -87,11 +147,13 @@
     }
   ],
   "week_to_date": {
-    "actual_hours": 0.56,
+    "actual_hours": 3.09,
     "planned_hours_to_date": 3.58,
     "planned_hours_week": 12.55,
     "by_sport_actual_h": {
-      "Run": 0.56
+      "Run": 0.56,
+      "Bike": 1.44,
+      "Strength": 1.09
     },
     "by_sport_planned_h": {
       "Bike": 6.33,
@@ -114,9 +176,25 @@
       null,
       null
     ],
-    "ctl": 62.2,
-    "atl": 68.4,
-    "tsb": -6.2
+    "ctl": 64.2,
+    "atl": 82.0,
+    "tsb": -17.8
   },
-  "flags": []
+  "flags": [
+    {
+      "level": "info",
+      "code": "z4plus",
+      "msg": "20' at Z4+ in an easy ride"
+    },
+    {
+      "level": "info",
+      "code": "decoupling",
+      "msg": "HR/power decoupling 7.3% (aerobic durability limit)"
+    },
+    {
+      "level": "warn",
+      "code": "too_long",
+      "msg": "1h06 vs 45' planned (46% over)"
+    }
+  ]
 }
