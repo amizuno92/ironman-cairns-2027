@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-25",
+  "weekday": "Fri",
+  "plan_week": 11,
+  "phase": "Base 3",
+  "week_kind": "load",
+  "sessions": [],
+  "missed_so_far_this_week": [
+    {
+      "id": "w11-tue-bike-1",
+      "date": "2026-12-22",
+      "sport": "Bike",
+      "title": "Intervals — Z4 threshold",
+      "duration_min": 75
+    },
+    {
+      "id": "w11-wed-swim-1",
+      "date": "2026-12-23",
+      "sport": "Swim",
+      "title": "CSS / threshold",
+      "duration_min": 65
+    },
+    {
+      "id": "w11-thu-strength-1",
+      "date": "2026-12-24",
+      "sport": "Strength",
+      "title": "Strength B — base",
+      "duration_min": 40
+    },
+    {
+      "id": "w11-fri-swim-1",
+      "date": "2026-12-25",
+      "sport": "Swim",
+      "title": "Long aerobic swim",
+      "duration_min": 45
+    }
+  ],
+  "still_to_do_this_week": [
+    {
+      "id": "w11-sat-bike-1",
+      "date": "2026-12-26",
+      "sport": "Bike",
+      "title": "Long ride",
+      "duration_min": 225
+    },
+    {
+      "id": "w11-sat-run-1",
+      "date": "2026-12-26",
+      "sport": "Run",
+      "title": "Brick run",
+      "duration_min": 10
+    },
+    {
+      "id": "w11-sun-swim-1",
+      "date": "2026-12-27",
+      "sport": "Swim",
+      "title": "Aerobic endurance",
+      "duration_min": 60
+    },
+    {
+      "id": "w11-sun-run-1",
+      "date": "2026-12-27",
+      "sport": "Run",
+      "title": "Long run",
+      "duration_min": 48
+    }
+  ],
+  "week_to_date": {
+    "actual_hours": 3.59,
+    "planned_hours_to_date": 6.83,
+    "planned_hours_week": 12.55,
+    "by_sport_actual_h": {
+      "Run": 1.06,
+      "Bike": 1.44,
+      "Strength": 1.09
+    },
+    "by_sport_planned_h": {
+      "Bike": 6.33,
+      "Strength": 1.42,
+      "Swim": 2.83,
+      "Run": 1.97
+    },
+    "run_km": 11.47,
+    "prev_week_run_km": 20.17,
+    "swims": 0
+  },
+  "wellness": {
+    "resting_hr_baseline": 53,
+    "resting_hr_recent": [
+      null,
+      null
+    ],
+    "hrv_baseline": 31.0,
+    "hrv_recent": [
+      null,
+      null
+    ],
+    "ctl": 62.2,
+    "atl": 66.4,
+    "tsb": -4.2
+  },
+  "flags": []
+}
