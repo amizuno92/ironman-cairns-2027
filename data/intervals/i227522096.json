@@ -1,0 +1,24 @@
+{
+  "id": "i227522096",
+  "icu_intervals": [
+    {
+      "start_index": 0,
+      "distance": 3.31,
+      "moving_time": 970,
+      "elapsed_time": 1339,
+      "average_watts": null,
+      "intensity": null,
+      "weighted_average_watts": null,
+      "decoupling": null,
+      "zone": 1,
+      "average_speed": 0.003412371,
+      "average_heartrate": 113,
+      "max_heartrate": 144,
+      "average_cadence": null,
+      "type": "WORK",
+      "end_index": 972,
+      "group_id": "1339s@113bpm",
+      "label": null
+    }
+  ]
+}

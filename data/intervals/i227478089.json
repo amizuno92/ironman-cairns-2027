@@ -1,0 +1,62 @@
+{
+  "id": "i227478089",
+  "icu_intervals": [
+    {
+      "start_index": 0,
+      "distance": 996.41003,
+      "moving_time": 326,
+      "elapsed_time": 326,
+      "average_watts": null,
+      "intensity": 77,
+      "weighted_average_watts": null,
+      "decoupling": null,
+      "zone": 1,
+      "average_speed": 3.0564725,
+      "average_heartrate": 130,
+      "max_heartrate": 138,
+      "average_cadence": 83.00307,
+      "type": "WORK",
+      "end_index": 326,
+      "group_id": "326s@130bpm83rpm",
+      "label": null
+    },
+    {
+      "start_index": 326,
+      "distance": 836.0399,
+      "moving_time": 277,
+      "elapsed_time": 277,
+      "average_watts": null,
+      "intensity": 82,
+      "weighted_average_watts": null,
+      "decoupling": null,
+      "zone": 1,
+      "average_speed": 3.0181947,
+      "average_heartrate": 137,
+      "max_heartrate": 140,
+      "average_cadence": 83.14079,
+      "type": "WORK",
+      "end_index": 603,
+      "group_id": "277s@137bpm83rpm",
+      "label": null
+    },
+    {
+      "start_index": 603,
+      "distance": null,
+      "moving_time": 1,
+      "elapsed_time": 1,
+      "average_watts": null,
+      "intensity": 83,
+      "weighted_average_watts": null,
+      "decoupling": null,
+      "zone": 1,
+      "average_speed": 3.113,
+      "average_heartrate": 140,
+      "max_heartrate": 140,
+      "average_cadence": 58.0,
+      "type": "RECOVERY",
+      "end_index": 604,
+      "group_id": null,
+      "label": null
+    }
+  ]
+}
