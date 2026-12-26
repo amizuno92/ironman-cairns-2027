@@ -1,0 +1,100 @@
+[
+  {
+    "id": "i227864847",
+    "name": "Surfing",
+    "type": "Surfing",
+    "start_date_local": "2026-12-26T05:01:32",
+    "start_date": "2026-12-25T19:01:32Z",
+    "moving_time": 10171,
+    "elapsed_time": 10788,
+    "distance": 5345.56,
+    "icu_intensity": 45.48799,
+    "icu_training_load": 62,
+    "average_heartrate": 106,
+    "max_heartrate": 139,
+    "average_speed": 0.516,
+    "pace": 0.5255688,
+    "icu_hr_zone_times": [
+      10197,
+      456,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "icu_hr_zones": [
+      129,
+      144,
+      149,
+      160,
+      165,
+      170,
+      175
+    ],
+    "interval_summary": [
+      "3x 35m53s 106bpm",
+      "2x 30m9s 105bpm",
+      "1x 11m51s 105bpm"
+    ],
+    "device_name": "iPhone16,2",
+    "source": "OAUTH_CLIENT",
+    "calories": 1532,
+    "icu_ctl": 68.40609,
+    "icu_atl": 97.38262,
+    "icu_weight": 80.0,
+    "icu_lap_count": 6,
+    "polarization_index": 0.0,
+    "lthr": 161,
+    "athlete_max_hr": 175
+  },
+  {
+    "id": "i227838114",
+    "name": "Surfing",
+    "type": "Surfing",
+    "start_date_local": "2026-12-26T10:12:34",
+    "start_date": "2026-12-26T00:12:34Z",
+    "moving_time": 3051,
+    "elapsed_time": 3077,
+    "distance": 1471.59,
+    "icu_intensity": 54.091385,
+    "icu_training_load": 25,
+    "average_heartrate": 115,
+    "max_heartrate": 150,
+    "average_speed": 1.562,
+    "pace": 0.48233038,
+    "icu_hr_zone_times": [
+      2355,
+      622,
+      75,
+      1,
+      0,
+      0,
+      0
+    ],
+    "icu_hr_zones": [
+      129,
+      144,
+      149,
+      160,
+      165,
+      170,
+      175
+    ],
+    "interval_summary": [
+      "1x 36m13s 118bpm",
+      "1x 15m4s 106bpm"
+    ],
+    "device_name": "Watch6,18",
+    "source": "OAUTH_CLIENT",
+    "total_elevation_gain": 660.0,
+    "calories": 453,
+    "icu_ctl": 68.40609,
+    "icu_atl": 97.38262,
+    "icu_weight": 80.0,
+    "icu_lap_count": 2,
+    "polarization_index": 0.0,
+    "lthr": 161,
+    "athlete_max_hr": 175
+  }
+]
