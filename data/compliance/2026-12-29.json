@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-29",
+  "weekday": "Tue",
+  "plan_week": 12,
+  "phase": "Base 3",
+  "week_kind": "load",
+  "sessions": [
+    {
+      "activity_id": "i229085973",
+      "name": "Gold Coast Road Cycling",
+      "actual_date": "2026-12-29",
+      "planned_date": "2026-12-29",
+      "moved": false,
+      "kind": "bike_endurance",
+      "planned_min": 75,
+      "actual_min": 81.3,
+      "duration_ratio": 1.08,
+      "avg_hr": 137,
+      "max_hr": 156,
+      "load": 77,
+      "rpe": null,
+      "feel": null,
+      "notes": null,
+      "avg_w": 172,
+      "np_w": 183,
+      "if": 0.76,
+      "decoupling_pct": -5.5,
+      "zone_secs": {
+        "Z1": 980,
+        "Z2": 1467,
+        "Z3": 1332,
+        "Z4": 659,
+        "Z5": 231,
+        "Z6": 175,
+        "Z7": 33,
+        "SS": 839
+      },
+      "flags": [
+        {
+          "level": "info",
+          "code": "z4plus",
+          "msg": "18' at Z4+ in an easy ride"
+        }
+      ],
+      "planned_id": "w12-tue-bike-1",
+      "planned_title": "Endurance ride",
+      "sport": "Bike"
+    }
+  ],
+  "missed_so_far_this_week": [],
+  "still_to_do_this_week": [
+    {
+      "id": "w12-wed-swim-1",
+      "date": "2026-12-30",
+      "sport": "Swim",
+      "title": "CSS / threshold",
+      "duration_min": 60
+    },
+    {
+      "id": "w12-wed-run-1",
+      "date": "2026-12-30",
+      "sport": "Run",
+      "title": "Easy run + strides",
+      "duration_min": 30
+    },
+    {
+      "id": "w12-thu-bike-1",
+      "date": "2026-12-31",
+      "sport": "Bike",
+      "title": "Endurance ride",
+      "duration_min": 80
+    },
+    {
+      "id": "w12-thu-strength-1",
+      "date": "2026-12-31",
+      "sport": "Strength",
+      "title": "Strength B — base",
+      "duration_min": 40
+    },
+    {
+      "id": "w12-fri-swim-1",
+      "date": "2027-01-01",
+      "sport": "Swim",
+      "title": "Long aerobic swim",
+      "duration_min": 60
+    },
+    {
+      "id": "w12-fri-run-1",
+      "date": "2027-01-01",
+      "sport": "Run",
+      "title": "Easy run",
+      "duration_min": 35
+    },
+    {
+      "id": "w12-sat-bike-1",
+      "date": "2027-01-02",
+      "sport": "Bike",
+      "title": "Long ride",
+      "duration_min": 235
+    },
+    {
+      "id": "w12-sat-run-1",
+      "date": "2027-01-02",
+      "sport": "Run",
+      "title": "Brick run",
+      "duration_min": 10
+    },
+    {
+      "id": "w12-sun-swim-1",
+      "date": "2027-01-03",
+      "sport": "Swim",
+      "title": "Aerobic endurance",
+      "duration_min": 60
+    },
+    {
+      "id": "w12-sun-run-1",
+      "date": "2027-01-03",
+      "sport": "Run",
+      "title": "Long run",
+      "duration_min": 54
+    }
+  ],
+  "week_to_date": {
+    "actual_hours": 2.7,
+    "planned_hours_to_date": 2.0,
+    "planned_hours_week": 13.07,
+    "by_sport_actual_h": {
+      "Strength": 1.35,
+      "Bike": 1.35
+    },
+    "by_sport_planned_h": {
+      "Bike": 6.5,
+      "Strength": 1.42,
+      "Swim": 3.0,
+      "Run": 2.15
+    },
+    "run_km": 0.0,
+    "prev_week_run_km": 21.35,
+    "swims": 0
+  },
+  "wellness": {
+    "resting_hr_baseline": 53,
+    "resting_hr_recent": [
+      null,
+      null
+    ],
+    "hrv_baseline": 39.0,
+    "hrv_recent": [
+      null,
+      null
+    ],
+    "ctl": 67.6,
+    "atl": 85.3,
+    "tsb": -17.7
+  },
+  "flags": [
+    {
+      "level": "info",
+      "code": "z4plus",
+      "msg": "18' at Z4+ in an easy ride"
+    }
+  ]
+}
