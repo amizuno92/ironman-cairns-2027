@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-22",
+  "label": "Strength A",
+  "week": 11,
+  "exercises": [
+    {"name": "Back Squat", "unit": "kg", "sets": [{"load": 100, "reps": 6}, {"load": 100, "reps": 6}, {"load": 100, "reps": 6}, {"load": 100, "reps": 6}]},
+    {"name": "Romanian Deadlift", "unit": "kg", "sets": [{"load": 100, "reps": 6}, {"load": 100, "reps": 6}, {"load": 100, "reps": 6}]},
+    {"name": "Leg press calf raise", "unit": "kg", "sets": [{"load": 120, "reps": 12}, {"load": 120, "reps": 12}, {"load": 120, "reps": 12}]},
+    {"name": "Seated Soleus Raise", "unit": "kg", "sets": [{"load": 60, "reps": 12}, {"load": 60, "reps": 12}, {"load": 60, "reps": 12}]}
+  ],
+  "notes": "Reported 28 Dec, assumed 22 Dec session. Squat/RDL held at 100 (maintenance). Calf press 120 (plates). Soleus held 60. Other lifts not reported."
+}
