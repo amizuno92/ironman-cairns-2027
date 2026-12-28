@@ -1,0 +1,95 @@
+[
+  {
+    "id": "i228630871",
+    "name": "Surfing",
+    "type": "Surfing",
+    "start_date_local": "2026-12-28T05:21:05",
+    "start_date": "2026-12-27T19:21:05Z",
+    "moving_time": 5767,
+    "elapsed_time": 6932,
+    "distance": 2695.06,
+    "icu_intensity": 38.810772,
+    "icu_training_load": 29,
+    "average_heartrate": 96,
+    "max_heartrate": 143,
+    "average_speed": 0.425,
+    "pace": 0.46732444,
+    "icu_hr_zone_times": [
+      6811,
+      112,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "icu_hr_zones": [
+      129,
+      144,
+      149,
+      160,
+      165,
+      170,
+      175
+    ],
+    "interval_summary": [
+      "1x 39m40s 100bpm",
+      "1x 46m40s 92bpm",
+      "1x 29m12s 95bpm"
+    ],
+    "device_name": "Watch6,18",
+    "source": "OAUTH_CLIENT",
+    "calories": 885,
+    "icu_ctl": 67.35473,
+    "icu_atl": 86.574684,
+    "icu_weight": 80.0,
+    "icu_lap_count": 3,
+    "polarization_index": 0.0,
+    "lthr": 161,
+    "athlete_max_hr": 175
+  },
+  {
+    "id": "i228690922",
+    "name": "Strength Training",
+    "type": "WeightTraining",
+    "start_date_local": "2026-12-28T12:04:53",
+    "start_date": "2026-12-28T02:04:53Z",
+    "moving_time": 4858,
+    "elapsed_time": 4858,
+    "icu_intensity": 35.497,
+    "icu_training_load": 17,
+    "average_heartrate": 92,
+    "max_heartrate": 138,
+    "icu_hr_zone_times": [
+      4859,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "icu_hr_zones": [
+      140,
+      149,
+      157,
+      166,
+      171,
+      176,
+      184
+    ],
+    "interval_summary": [
+      "1x 1h20m 92bpm"
+    ],
+    "device_name": "Watch6,18",
+    "source": "OAUTH_CLIENT",
+    "calories": 399,
+    "icu_ctl": 67.35473,
+    "icu_atl": 86.574684,
+    "icu_weight": 80.0,
+    "icu_lap_count": 1,
+    "polarization_index": 0.0,
+    "lthr": 167,
+    "athlete_max_hr": 184
+  }
+]

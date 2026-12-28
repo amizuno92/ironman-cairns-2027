@@ -4,7 +4,35 @@
   "plan_week": 12,
   "phase": "Base 3",
   "week_kind": "load",
-  "sessions": [],
+  "sessions": [
+    {
+      "activity_id": "i228690922",
+      "name": "Strength Training",
+      "actual_date": "2026-12-28",
+      "planned_date": "2026-12-29",
+      "moved": true,
+      "kind": "strength",
+      "planned_min": 45,
+      "actual_min": 81.0,
+      "duration_ratio": 1.8,
+      "avg_hr": 92,
+      "max_hr": 138,
+      "load": 17,
+      "rpe": null,
+      "feel": null,
+      "notes": null,
+      "flags": [
+        {
+          "level": "warn",
+          "code": "too_long",
+          "msg": "1h21 vs 45' planned (80% over)"
+        }
+      ],
+      "planned_id": "w12-tue-strength-1",
+      "planned_title": "Strength A — base",
+      "sport": "Strength"
+    }
+  ],
   "missed_so_far_this_week": [],
   "still_to_do_this_week": [
     {
@@ -13,13 +41,6 @@
       "sport": "Bike",
       "title": "Endurance ride",
       "duration_min": 75
-    },
-    {
-      "id": "w12-tue-strength-1",
-      "date": "2026-12-29",
-      "sport": "Strength",
-      "title": "Strength A — base",
-      "duration_min": 45
     },
     {
       "id": "w12-wed-swim-1",
@@ -93,10 +114,12 @@
     }
   ],
   "week_to_date": {
-    "actual_hours": 0.0,
+    "actual_hours": 1.35,
     "planned_hours_to_date": 0.0,
     "planned_hours_week": 13.07,
-    "by_sport_actual_h": {},
+    "by_sport_actual_h": {
+      "Strength": 1.35
+    },
     "by_sport_planned_h": {
       "Bike": 6.5,
       "Strength": 1.42,
@@ -108,19 +131,25 @@
     "swims": 0
   },
   "wellness": {
-    "resting_hr_baseline": 53,
+    "resting_hr_baseline": 54.0,
     "resting_hr_recent": [
       null,
-      null
+      55
     ],
-    "hrv_baseline": 34.0,
+    "hrv_baseline": 36.5,
     "hrv_recent": [
       null,
-      null
+      28.0
     ],
-    "ctl": 66.7,
-    "atl": 80.5,
-    "tsb": -13.8
+    "ctl": 67.4,
+    "atl": 86.6,
+    "tsb": -19.2
   },
-  "flags": []
+  "flags": [
+    {
+      "level": "warn",
+      "code": "too_long",
+      "msg": "1h21 vs 45' planned (80% over)"
+    }
+  ]
 }
