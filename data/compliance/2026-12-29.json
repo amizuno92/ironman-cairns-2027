@@ -109,7 +109,7 @@
       "id": "w12-sun-swim-1",
       "date": "2027-01-03",
       "sport": "Swim",
-      "title": "Aerobic endurance",
+      "title": "Aerobic endurance (optional)",
       "duration_min": 60
     },
     {
@@ -139,15 +139,15 @@
     "swims": 0
   },
   "wellness": {
-    "resting_hr_baseline": 53,
+    "resting_hr_baseline": 54.0,
     "resting_hr_recent": [
       null,
-      null
+      58
     ],
-    "hrv_baseline": 39.0,
+    "hrv_baseline": 36.5,
     "hrv_recent": [
       null,
-      null
+      25.0
     ],
     "ctl": 67.6,
     "atl": 85.3,
