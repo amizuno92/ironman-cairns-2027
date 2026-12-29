@@ -68,8 +68,10 @@ def swim_aero(mins, ph="base"):
     d = r100(mins * 50)
     main = d - 700
     n, rem = divmod(main, 400)
-    tool = "pull buoy" if ph == "base" else "pull buoy + paddles"
-    ms = f"{n}×400 @ {pace(CSS+8)}–{pace(CSS+14)}/100m, 20s rest (every 2nd rep with {tool})"
+    if ph == "base":  # paddles bought 29 Dec 2026: start with one paddle rep per session
+        ms = f"{n}×400 @ {pace(CSS+8)}–{pace(CSS+14)}/100m, 20s rest (rep 2 with pull buoy + paddles, rep 4 pull buoy only)"
+    else:
+        ms = f"{n}×400 @ {pace(CSS+8)}–{pace(CSS+14)}/100m, 20s rest (every 2nd rep with pull buoy + paddles)"
     if rem:
         ms += f" + {rem} steady pull"
     det = f"WU 300 easy + 4×50 build /15s. MS {ms}. CD 200 easy. All reps ≥50m (Watch-safe)."
@@ -114,10 +116,10 @@ def swim_end(mins, ph="base"):
     main = d - 600
     if ph == "base":
         n = main // 500
-        ms = f"{n}×500 @ {pace(CSS+8)}–{pace(CSS+14)}/100m /30s" + (f" + {main-n*500} easy" if main - n*500 else "")
+        ms = f"{n}×500 @ {pace(CSS+8)}–{pace(CSS+14)}/100m /30s" + (f" + {main-n*500} steady with pull buoy + paddles" if main - n*500 else "")
     else:
         n = main // 1000
-        ms = f"{n}×1000 @ IM pace {P(8)}–{P(12)}/100m /30s" + (f" + {main-n*1000} pull" if main - n*1000 else "")
+        ms = f"{n}×1000 @ IM pace {P(8)}–{P(12)}/100m /30s" + (f" + {main-n*1000} pull buoy + paddles" if main - n*1000 else "")
     det = f"WU 400 easy. MS {ms}. CD 200. Hold pace — the goal is aerobic durability, not speed."
     return S("Swim", "Long aerobic swim", mins, det, SW_Z2, "3–4", 0, d / 1000)
 
@@ -968,6 +970,35 @@ def indonesia():
 
 indonesia()
 z2_until_trip()
+
+
+def no_paddles_after_trip():
+    # Week 17 is the first pool week after ~3 weeks without swimming: buoy only, no paddles, to spare the shoulders.
+    for x in SESSIONS:
+        if x["wk"] == 17 and x["sport"] == "Swim" and "paddles" in x.get("details", ""):
+            x["details"] = (x["details"].replace("pull buoy + paddles", "pull buoy")
+                            + " No paddles this week (first week back in the pool).")
+
+
+no_paddles_after_trip()
+
+
+def third_swim_optional(from_week=12):
+    # Andrew, 29 Dec 2026: 2 key swims a week (CSS + long); the 3rd swim is optional, nothing replaces it.
+    by_wk = {}
+    for x in SESSIONS:
+        if x["sport"] == "Swim" and x["wk"] >= from_week:
+            by_wk.setdefault(x["wk"], []).append(x)
+    for w, sw in by_wk.items():
+        if len(sw) < 3:
+            continue
+        cand = [x for x in sw if not x["title"].startswith("TEST") and "CSS" not in x["title"]]
+        x = max(cand, key=lambda x: (x["date"], DAYS.index(x["day"])))
+        x["title"] += " (optional)"
+        x["details"] = "OPTIONAL 3rd swim: skip it if you're tired or short on time, and don't replace it. " + x["details"]
+
+
+third_swim_optional()
 
 # ---------------- sub-11 bike targets (from Build 1, wk 15) ----------------
 def sub11_bike():

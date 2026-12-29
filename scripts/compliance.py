@@ -228,7 +228,8 @@ def main():
 
     matched = set(pairs.values())
     missed = [{"id": p["id"], "date": p["date"], "sport": p["sport"], "title": p["title"], "duration_min": p["duration_min"]}
-              for p in planned_week if p["id"] not in matched and p["date"] <= day.isoformat()]
+              for p in planned_week if p["id"] not in matched and p["date"] <= day.isoformat()
+              and "(optional)" not in p["title"]]  # skipped optional sessions are not missed
     remaining = [{"id": p["id"], "date": p["date"], "sport": p["sport"], "title": p["title"], "duration_min": p["duration_min"]}
                  for p in planned_week if p["id"] not in matched and p["date"] > day.isoformat()]
 
