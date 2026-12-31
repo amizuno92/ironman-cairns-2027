@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-31",
+  "label": "Strength B",
+  "week": 12,
+  "exercises": [
+    {"name": "Pendulum Squat", "unit": "kg", "sets": [{"load": 10, "reps": 10}, {"load": 10, "reps": 10}, {"load": 10, "reps": 10}]},
+    {"name": "Single-leg Romanian Deadlift", "unit": "kg", "sets": [{"load": 17.5, "reps": 8}, {"load": 17.5, "reps": 8}, {"load": 17.5, "reps": 8}]},
+    {"name": "Hip Abduction", "unit": "kg", "sets": [{"load": 50, "reps": 15}, {"load": 50, "reps": 15}]},
+    {"name": "Hip Adduction", "unit": "kg", "sets": [{"load": 29, "reps": 15}, {"load": 29, "reps": 15}]}
+  ],
+  "notes": "Pendulum reset to 10 kg plates for full depth. Pendulum/SL RDL sets assumed at prescription. Other lifts not reported."
+}
