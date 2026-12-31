@@ -155,14 +155,14 @@
     "swims": 1
   },
   "wellness": {
-    "resting_hr_baseline": 55.0,
+    "resting_hr_baseline": 55,
     "resting_hr_recent": [
-      null,
+      56,
       58
     ],
-    "hrv_baseline": 36.5,
+    "hrv_baseline": 34.0,
     "hrv_recent": [
-      null,
+      27.0,
       35.0
     ],
     "ctl": 68.0,
