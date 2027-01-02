@@ -4,7 +4,77 @@
   "plan_week": 12,
   "phase": "Base 3",
   "week_kind": "load",
-  "sessions": [],
+  "sessions": [
+    {
+      "activity_id": "i231144437",
+      "name": "Gold Coast Road Cycling",
+      "actual_date": "2027-01-02",
+      "planned_date": "2027-01-02",
+      "moved": false,
+      "kind": "bike_long",
+      "planned_min": 235,
+      "actual_min": 227.9,
+      "duration_ratio": 0.97,
+      "avg_hr": 140,
+      "max_hr": 163,
+      "load": 265,
+      "rpe": null,
+      "feel": null,
+      "notes": null,
+      "avg_w": 178,
+      "np_w": 202,
+      "if": 0.83,
+      "decoupling_pct": 16.2,
+      "zone_secs": {
+        "Z1": 2619,
+        "Z2": 4340,
+        "Z3": 3149,
+        "Z4": 1943,
+        "Z5": 824,
+        "Z6": 559,
+        "Z7": 241,
+        "SS": 2114
+      },
+      "flags": [
+        {
+          "level": "warn",
+          "code": "too_hard",
+          "msg": "NP 202W above the 186W ceiling for this ride"
+        },
+        {
+          "level": "info",
+          "code": "decoupling",
+          "msg": "HR/power decoupling 16.2% (aerobic durability limit)"
+        }
+      ],
+      "planned_id": "w12-sat-bike-1",
+      "planned_title": "Long ride",
+      "sport": "Bike"
+    },
+    {
+      "activity_id": "i231135142",
+      "name": "Run",
+      "actual_date": "2027-01-02",
+      "planned_date": "2027-01-02",
+      "moved": false,
+      "kind": "brick",
+      "planned_min": 10,
+      "actual_min": 10.0,
+      "duration_ratio": 1.0,
+      "avg_hr": 136,
+      "max_hr": 146,
+      "load": 8,
+      "rpe": 4,
+      "feel": null,
+      "notes": null,
+      "distance_km": 1.8,
+      "pace_s_per_km": 334.0,
+      "flags": [],
+      "planned_id": "w12-sat-run-1",
+      "planned_title": "Brick run",
+      "sport": "Run"
+    }
+  ],
   "missed_so_far_this_week": [
     {
       "id": "w12-fri-swim-1",
@@ -12,20 +82,6 @@
       "sport": "Swim",
       "title": "Long aerobic swim",
       "duration_min": 60
-    },
-    {
-      "id": "w12-sat-bike-1",
-      "date": "2027-01-02",
-      "sport": "Bike",
-      "title": "Long ride",
-      "duration_min": 235
-    },
-    {
-      "id": "w12-sat-run-1",
-      "date": "2027-01-02",
-      "sport": "Run",
-      "title": "Brick run",
-      "duration_min": 10
     }
   ],
   "still_to_do_this_week": [
@@ -45,13 +101,13 @@
     }
   ],
   "week_to_date": {
-    "actual_hours": 7.03,
+    "actual_hours": 10.99,
     "planned_hours_to_date": 11.17,
     "planned_hours_week": 13.07,
     "by_sport_actual_h": {
       "Strength": 2.88,
-      "Bike": 2.71,
-      "Run": 0.59,
+      "Bike": 6.51,
+      "Run": 0.76,
       "Swim": 0.85
     },
     "by_sport_planned_h": {
@@ -60,24 +116,35 @@
       "Swim": 3.0,
       "Run": 2.15
     },
-    "run_km": 6.46,
+    "run_km": 8.26,
     "prev_week_run_km": 21.35,
     "swims": 1
   },
   "wellness": {
-    "resting_hr_baseline": 57,
+    "resting_hr_baseline": 56.5,
     "resting_hr_recent": [
       null,
-      null
+      53
     ],
-    "hrv_baseline": 33.0,
+    "hrv_baseline": 32.0,
     "hrv_recent": [
       null,
-      null
+      17.0
     ],
-    "ctl": 65.2,
-    "atl": 65.1,
-    "tsb": 0.1
+    "ctl": 71.6,
+    "atl": 101.5,
+    "tsb": -29.9
   },
-  "flags": []
+  "flags": [
+    {
+      "level": "warn",
+      "code": "too_hard",
+      "msg": "NP 202W above the 186W ceiling for this ride"
+    },
+    {
+      "level": "info",
+      "code": "decoupling",
+      "msg": "HR/power decoupling 16.2% (aerobic durability limit)"
+    }
+  ]
 }
